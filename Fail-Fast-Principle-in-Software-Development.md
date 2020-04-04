@@ -4,6 +4,9 @@ The program continues working right after an error but fails in strange ways lat
 
 A system that fails fast does exactly the opposite: when a problem occurs, it fails immediately and visibly.
 
+Failing fast means that code should reveal its bugs as early as possible. The earlier a problem is observed (the closer to its cause), the easier it is to find and fix.
+
+
 For example, consider a method that reads a property from a configuration file. What should happen when the property isn’t present? A common approach is to return null or a default value: 
 
 public int maxConnections() {
