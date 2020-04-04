@@ -6,18 +6,17 @@ A system that fails fast does exactly the opposite: when a problem occurs, it fa
 
 For example, consider a method that reads a property from a configuration file. What should happen when the property isn’t present? A common approach is to return null or a default value: 
 
-`public int maxConnections() {`
-`string property =`
-`getProperty(“maxConnections”);`
-`if (property == null) {`
-`return 10;`
-`}`
-`else {`
-`return property.toInt();`
-`}`
-`}`
-In contrast, a program that fails fast will
-throw an exception:
+public int maxConnections() {
+string property =
+getProperty(“maxConnections”);
+if (property == null) {
+return 10;
+}
+else {
+return property.toInt();
+}
+}
+In contrast, a program that fails fast will throw an exception:
 public int maxConnections() {
 string property =
 getProperty(“maxConnections”);
@@ -31,3 +30,6 @@ else {
 return property.toInt();
 }
 }
+
+**## Fail-fast fundamentals**
+
