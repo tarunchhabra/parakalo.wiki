@@ -1,6 +1,7 @@
 Fail-Fast- 
 
 a) throw exception early rather than executing many lines of code and then throwing exception.
+So, put an if condition before doing calculations on the fields.
 b) Circuit breaker in micro services
 
 
