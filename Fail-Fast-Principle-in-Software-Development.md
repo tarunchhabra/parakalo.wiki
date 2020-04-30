@@ -2,6 +2,7 @@ Fail-Fast-
 
 a) throw exception early rather than executing many lines of code and then throwing exception.
 So, put an if condition before doing calculations on the fields.
+Use- Objects.Null, Guava's Preconditions.checkArguments, Apache's ObjectUtils.isnOtEmpty()
 b) Circuit breaker in micro services
 
 
