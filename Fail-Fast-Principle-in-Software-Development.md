@@ -1,3 +1,9 @@
+Fail-Fast- 
+
+a) throw exception early rather than executing many lines of code and then throwing exception.
+b) Circuit breaker in micro services
+
+
 Some people recommend making your software robust by working around problems automatically.
 This results in the software “failing slowly.”
 The program continues working right after an error but fails in strange ways later on.
