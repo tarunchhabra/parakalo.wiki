@@ -1,8 +1,24 @@
 Fail-Fast- 
 
+https://medium.com/@marxallski/fail-fast-or-fail-safe-3b9ff8f68c26
+
 a) throw exception early rather than executing many lines of code and then throwing exception.
 So, put an if condition before doing calculations on the fields.
 Use- Objects.Null, Guava's Preconditions.checkArguments, Apache's ObjectUtils.isnOtEmpty()
+
+
+How to fail first in a correct way?
+
+Use annotations and define correct contracts for your methods
+
+Avoid “if something then return” on the top of your methods that check state of parameters is the contract of the method already defines it. If you know that this should not happen throw and exception!
+
+Avoid “try catch” for no reason,“just as precaution” is not a valid sentence. If the method really needs a try catch, use it, and be specific as possible, don’t just use Exception class or throwable.
+
+Print the stack trace!! On Android is even better if you do something like Log.e(TAG, “Some text that leads easily to this part of code”, throwable);
+
+Avoid empty else.
+
 b) Circuit breaker in micro services
 
 
