@@ -145,7 +145,22 @@ The Integration Tier also uses RabbitMQ internally to distribute load across the
 
 RabbitMQ needs to be configured with at least 2 ‘persistent’ nodes to guarantee that no messages are lost in case of one node failing in the cluster, see http://www.rabbitmq.com/ clustering.html.
 
+## Why do we need to use RabbitMQ?
 
+Decouple: What means by decoupling is separate the core components of the application. This is what any application that implement micro-services wanted. 
+Because their application will be maintainable and improve it’s quality of Single Responsibility Principle.
+
+Flexibility: Because the application has been decoupled, so the application will be flexible enough for being develop to the next phase. 
+But no only that flexible, because if you are using RabbitMQ, you will be able to connect 2 different apps/service that written by different app, these application will talk to each other by the help of a “translator” which is MOM.
+
+## Another benefit of using RabbitMQ:
+- Highly Available Queue
+- Multi-Protocol
+- Many Client
+- Clustering
+- Management UI
+- Tracing (Using dashboard can trace support)
+- Plugin System (Extend core broker functionality in a variety of ways)
 
 
 
