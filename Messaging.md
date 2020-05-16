@@ -79,5 +79,13 @@ For example, a very low-latency broker(Kafka) might not preserve ordering, make 
 
 A messaging broker that guarantees delivery and reliably(Rabbit MQ) stores messages on disk will probably have higher latency.
 
+RabbitMQ vs Kafka
+
+What is the differences between RabbitMQ and Kafka? A
+
+Kafka -> Dumb Broker, Smart Consumer to read its buffer
+
+RabbitMQ -> Smart Broker, Dumb Consumer to read its buffer
+
 
 https://microservices.io/patterns/communication-style/messaging.html
