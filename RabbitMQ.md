@@ -72,11 +72,11 @@ The exchange might look at this key when deciding how to route the message to qu
 
 ## Types of Exchanges
 
-Direct (message goes to the queue where binding key exactly matching with routing key)
+Direct (message goes to the queue where **binding key exactly matching with routing key**)
 
-Topic (messages are routed based on the pattern match between routing and binding key)
+Topic (messages are routed based on the **pattern match between routing and binding key**)
 
-Fanout (messages are broadcasted to all the queues bounded with an exchange. Routing key is ignored)
+Fanout (messages are broadcasted to all the queues bounded with an exchange. **Routing key is ignored**)
 
 Headers (similar to topic, it matches message attributes [key-value] pair. It supports x-match=all/any whereas ‘all’ matches entire message attributes, ‘any’ looks for at least one match)
 
