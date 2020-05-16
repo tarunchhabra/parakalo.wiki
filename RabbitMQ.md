@@ -180,8 +180,12 @@ But no only that flexible, because if you are using RabbitMQ, you will be able t
 
 ![](https://miro.medium.com/max/1400/1*pLL0P3TyaIzgQaGJKeSRnQ.jpeg)
 
+
+
+## Ref:
 https://medium.com/faun/rabbitmq-connection-vs-channel-aed1188a7f3a
 
+https://medium.com/ryans-dev-notes/learning-rabbitmq-3f59d11f66b4
 
 https://medium.com/swlh/a-quick-guide-to-understanding-rabbitmq-amqp-ba25fdfe421d
 
