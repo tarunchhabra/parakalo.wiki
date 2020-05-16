@@ -31,6 +31,9 @@ There are three AMQP entities in RabbitMQ:
 2) Binding
 3) Queues
 
+![](https://miro.medium.com/max/1040/1*f3HZ6bUHJVT9HVguid_f0Q.png)
+
+
 Messages published by a publisher are first received by the Exchange in RabbitMQ, then Exchanges will distribute message copies to Queues.
 To send appropriate messages to the appropriate queues, rules called Bindings are used.
 
