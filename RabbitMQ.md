@@ -19,6 +19,18 @@ HTTP — you’re probably familiar with this one. It is not a messaging protoco
 2) It assists in the development of distributed, fault-tolerant and asynchronous applications.
 
 
+## RabbitMQ implement this characteristics:
+
+Security —support authentication, authorization, LDAP, and TLS via RabbitMQ plugins.
+
+Reliability — confirms the message was successfully delivered to the message broker and confirms that the message was successfully processed by the consumer. RabbitMQ also have a builtin clustering feature that results to high availability, and scalability. There’s also an option to make your data persistent so the message wont be lost in case the broker quits or crashes.
+
+Interoperability — message is transfer as stream of bytes so any clients can operate on it. RabbitMQ supports a lot of client libraries and and dev tools, in different programming languages.
+
+Open and Standard — aside from following the open standards of AMQP, RabbitMQ is open source and anyone can contribute to make it better.
+
+
+
 ## **Here’s how it works:**
 
 Producers send/publish the messages to the broker -> Consumers receive the messages from the broker. RabbitMQ acts a communication middleware between both producers and consumers even if they run on different machines.
