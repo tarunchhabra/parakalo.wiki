@@ -62,9 +62,10 @@ In **AMQP 0–9–1, the applications **has more control over the message it sen
 
 https://www.rabbitmq.com/tutorials/amqp-concepts.html
 
-Sending messages to multiple queues, exchange is connected to the queues by the binding and the routing key. 
+**Sending messages to multiple queues, exchange is connected to the queues by the binding and the routing key. **
 
- A Binding is a “link” that you set up to connect a queue to an exchange. The Routing key is a message attribute()specified in header.
+A Binding is a “link” that you set up to connect a queue to an exchange. 
+The Routing key is a message attribute()specified in header.
 
 The exchange might look at this key when deciding how to route the message to queues (depending on exchange type).
 
