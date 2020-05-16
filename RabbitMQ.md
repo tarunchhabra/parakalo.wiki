@@ -59,14 +59,26 @@ Sending messages to multiple queues, exchange is connected to the queues by the 
 
 The exchange might look at this key when deciding how to route the message to queues (depending on exchange type).
 
+
 RabbitMQ is a messaging broker –an intermediary for messaging. We use it to provide asynchronous worker queues that are clustered, mirrored and persistent
 
 The Integration Tier also uses RabbitMQ internally to distribute load across the integration cluster. 
 
+
+
+ Each message broker implements the message channel concept in a different way.
+
+For P2P communication RabbitMQ uses - Exchange + queue
+For Pub-Sub RabbitMQ uses fanout exchange and a queue per consumer
+
+
+
+## Usage:
+
 RabbitMQ needs to be configured with at least 2 ‘persistent’ nodes to guarantee that no messages are lost in case of one node failing in the cluster, see http://www.rabbitmq.com/ clustering.html.
 
 
-A**MQP is the core protocol for RabbitMQ (a Message Broker)**, but it also supports STORM, MQTT and HTTP through the use of plugins.
+AMQP is the core protocol for RabbitMQ (a Message Broker), but it also supports STORM, MQTT and HTTP through the use of plugins.
 STOMP — a simple text based messaging protocol
 MQTT — is a binary protocol known for its lightweight messaging
 HTTP — you’re probably familiar with this one. It is not a messaging protocol, but management plugins in RabbitMQ use HTTP to send and receive messages.
