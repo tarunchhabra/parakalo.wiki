@@ -3,11 +3,11 @@
 RabbitMq- is a message-queueing software called message broker or queue manager (an intermediary for messaging). 
 
 AMQP is the core protocol for RabbitMQ (a Message Broker), but it also supports STORM, MQTT and HTTP through the use of plugins.
-
+Advanced Message Queuing Protocol(AMQP). It is a binary application layer protocol, designed to efficiently support a wide variety of messaging applications and communication patterns. It assists in the development of distributed, fault-tolerant and asynchronous applications.
 
 1) RabbitMQ  gives your applications a common platform to send and receive messages, and your messages a safe place to live until received.
 
-_** It assists in the development of distributed, fault-tolerant and asynchronous applications.**_
+2) It assists in the development of distributed, fault-tolerant and asynchronous applications.
 
 
 ## **Here’s how it works:**
