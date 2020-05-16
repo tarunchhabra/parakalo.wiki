@@ -95,6 +95,13 @@ MQTT — is a binary protocol known for its lightweight messaging
 HTTP — you’re probably familiar with this one. It is not a messaging protocol, but management plugins in RabbitMQ use HTTP to send and receive messages.
 
 
+## Steps to follow when setting up a connection and publishing a message/consuming a message
+
+![](https://miro.medium.com/max/1400/1*pLL0P3TyaIzgQaGJKeSRnQ.jpeg)
+
+https://medium.com/faun/rabbitmq-connection-vs-channel-aed1188a7f3a
+
+
 https://medium.com/swlh/a-quick-guide-to-understanding-rabbitmq-amqp-ba25fdfe421d
 
 https://medium.com/faun/rabbitmq-an-introduction-b84370fcf31
