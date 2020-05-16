@@ -92,9 +92,12 @@ Fanout (messages are broadcasted to all the queues bounded with an exchange. **R
 
 Headers (similar to topic, it matches message attributes [key-value] pair. It supports x-match=all/any whereas ‘all’ matches entire message attributes, ‘any’ looks for at least one match)
 
-XCHANGE TYPE	BEHAVIOUR
+So,
+
 Direct	The binding key must match the routing key exactly - no wildcard support.
+
 Topic	Same as Direct, but wildcards are allowed in the binding key. '#' matches zero or more dot-delimited words and '*' matches exactly one such word.
+
 Fanout	The routing and binding keys are ignored - all published messages go to all
 
 ![](https://miro.medium.com/max/1400/1*HoAG-7IhLaXShPJG-g9kvA.png)
@@ -105,6 +108,33 @@ For P2P communication RabbitMQ uses - Exchange + queue
 For Pub-Sub RabbitMQ uses fanout exchange and a queue per consumer
 
 
+## Let’s Sum up the core concept!
+
+Producers emits the messages to exchange.
+
+Consumers receive messages from the queues.
+
+Binding connects an exchange with a queue using a binding key.
+
+Exchange compares routing key with binding key.
+
+Messages distribution depends on exchange type.
+
+Exchange type: fanout, direct, topic and header.
+
+## Why RabbitMQ ?
+
+You might need messaging if … you need to scale.
+
+You might need messaging if … you need to **monitor data feeds**.
+
+You might need messaging if … you need a message delivered responsibly.
+
+You might need messaging if … you need things done in order.
+
+You might need messaging if … you are using the cloud.
+
+-- for distributing load.
 
 ## Usage:
 
