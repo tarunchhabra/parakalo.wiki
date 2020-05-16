@@ -4,6 +4,11 @@ RabbitMq- is a message-queueing software called message broker or queue manager 
 
 AMQP is the core protocol for RabbitMQ (a Message Broker), but it also supports STORM, MQTT and HTTP through the use of plugins.
 Advanced Message Queuing Protocol(AMQP). It is a binary application layer protocol, designed to efficiently support a wide variety of messaging applications and communication patterns. It assists in the development of distributed, fault-tolerant and asynchronous applications.
+STOMP — a simple text based messaging protocol
+MQTT — is a binary protocol known for its lightweight messaging
+HTTP — you’re probably familiar with this one. It is not a messaging protocol, but management plugins in RabbitMQ use HTTP to send and receive messages.
+
+
 
 1) RabbitMQ  gives your applications a common platform to send and receive messages, and your messages a safe place to live until received.
 
@@ -60,9 +65,6 @@ Sending messages to multiple queues, exchange is connected to the queues by the 
 The exchange might look at this key when deciding how to route the message to queues (depending on exchange type).
 
 
-RabbitMQ is a messaging broker –an intermediary for messaging. We use it to provide asynchronous worker queues that are clustered, mirrored and persistent
-
-The Integration Tier also uses RabbitMQ internally to distribute load across the integration cluster. 
 
 ## Types of Exchanges
 
@@ -86,13 +88,15 @@ For Pub-Sub RabbitMQ uses fanout exchange and a queue per consumer
 
 ## Usage:
 
+RabbitMQ is a messaging broker –an intermediary for messaging. We use it to provide asynchronous worker queues that are clustered, mirrored and persistent
+
+The Integration Tier also uses RabbitMQ internally to distribute load across the integration cluster. 
+
+
 RabbitMQ needs to be configured with at least 2 ‘persistent’ nodes to guarantee that no messages are lost in case of one node failing in the cluster, see http://www.rabbitmq.com/ clustering.html.
 
 
-AMQP is the core protocol for RabbitMQ (a Message Broker), but it also supports STORM, MQTT and HTTP through the use of plugins.
-STOMP — a simple text based messaging protocol
-MQTT — is a binary protocol known for its lightweight messaging
-HTTP — you’re probably familiar with this one. It is not a messaging protocol, but management plugins in RabbitMQ use HTTP to send and receive messages.
+
 
 
 ## Steps to follow when setting up a connection and publishing a message/consuming a message
