@@ -32,6 +32,17 @@ Afterwards, the message will be picked up and consumed from the queue; this is c
 
 By having a more complex application we would have multiple queues. So the messages (exchange) will send it in the multiple queues.
 
+**Steps:**
+The producer publishes a message to the exchange and identifies the routing key.
+
+The exchange receives the message and is now responsible for the routing of the message.
+
+A binding has to be set up between the queue and the exchange. In this case, we have bindings to three different queues from the exchange. The exchange routes the message into the queues.
+
+The messages stay in the queue until they are handled by a consumer.
+
+The consumer handles the message.
+
 ## Message flow in RabbitMQ
 
 There are three AMQP entities in RabbitMQ:
