@@ -92,6 +92,10 @@ Fanout (messages are broadcasted to all the queues bounded with an exchange. **R
 
 Headers (similar to topic, it matches message attributes [key-value] pair. It supports x-match=all/any whereas ‘all’ matches entire message attributes, ‘any’ looks for at least one match)
 
+XCHANGE TYPE	BEHAVIOUR
+Direct	The binding key must match the routing key exactly - no wildcard support.
+Topic	Same as Direct, but wildcards are allowed in the binding key. '#' matches zero or more dot-delimited words and '*' matches exactly one such word.
+Fanout	The routing and binding keys are ignored - all published messages go to all
 
 ![](https://miro.medium.com/max/1400/1*HoAG-7IhLaXShPJG-g9kvA.png)
 
