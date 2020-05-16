@@ -96,3 +96,5 @@ HTTP — you’re probably familiar with this one. It is not a messaging protoco
 
 
 https://medium.com/swlh/a-quick-guide-to-understanding-rabbitmq-amqp-ba25fdfe421d
+
+https://medium.com/faun/rabbitmq-an-introduction-b84370fcf31
