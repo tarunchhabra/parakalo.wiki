@@ -64,9 +64,20 @@ RabbitMQ is a messaging broker –an intermediary for messaging. We use it to pr
 
 The Integration Tier also uses RabbitMQ internally to distribute load across the integration cluster. 
 
+## Types of Exchanges
+
+Direct (message goes to the queue where binding key exactly matching with routing key)
+
+Topic (messages are routed based on the pattern match between routing and binding key)
+
+Fanout (messages are broadcasted to all the queues bounded with an exchange. Routing key is ignored)
+
+Headers (similar to topic, it matches message attributes [key-value] pair. It supports x-match=all/any whereas ‘all’ matches entire message attributes, ‘any’ looks for at least one match)
 
 
- Each message broker implements the message channel concept in a different way.
+![](https://miro.medium.com/max/1400/1*HoAG-7IhLaXShPJG-g9kvA.png)
+
+ ## Each message broker implements the message channel concept in a different way.
 
 For P2P communication RabbitMQ uses - Exchange + queue
 For Pub-Sub RabbitMQ uses fanout exchange and a queue per consumer
