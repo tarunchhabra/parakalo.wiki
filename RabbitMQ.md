@@ -63,7 +63,10 @@ The Integration Tier also uses RabbitMQ internally to distribute load across the
 RabbitMQ needs to be configured with at least 2 ‘persistent’ nodes to guarantee that no messages are lost in case of one node failing in the cluster, see http://www.rabbitmq.com/ clustering.html.
 
 
-
+A**MQP is the core protocol for RabbitMQ (a Message Broker)**, but it also supports STORM, MQTT and HTTP through the use of plugins.
+STOMP — a simple text based messaging protocol
+MQTT — is a binary protocol known for its lightweight messaging
+HTTP — you’re probably familiar with this one. It is not a messaging protocol, but management plugins in RabbitMQ use HTTP to send and receive messages.
 
 
 https://medium.com/swlh/a-quick-guide-to-understanding-rabbitmq-amqp-ba25fdfe421d
