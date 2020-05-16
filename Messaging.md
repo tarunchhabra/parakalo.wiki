@@ -36,7 +36,7 @@ Message brokers act as a hub to route appropriate messages to appropriate destin
 
 In a nutshell, a Message Broker routes appropriate messages to their appropriate destinations, similar to the way a Telephone Switching Office works.
 
-Examples- Apache Kafka(Topic), Rabbit MQ(Exchange and Queues), AWS Kinesis(Streams), AWS SQS(Queue)
+Examples- Apache Kafka(Topic), Rabbit MQ(Exchange and Queues), AWS Kinesis(Streams), AWS SQS(Queue)- SQL only supports P2P
 
 
 Advantages of Messaging:
@@ -50,6 +50,34 @@ Advantages of Messaging:
 DisAdvantages of Messaging:
 
 1) Potential Single Point of failure.
+
+
+## When selecting a message broker, you have various factors to consider, including the following:
+
+Supported programming languages— You probably should pick one that supports a variety of programming languages.
+
+Supported messaging standards— Does the message broker support any standards, such as AMQP and STOMP, or is it proprietary?
+
+Messaging ordering— Does the message broker preserve ordering of messages?
+
+Delivery guarantees— What kind of delivery guarantees does the broker make?
+
+Persistence— Are messages persisted to disk and able to survive broker crashes?
+
+Durability— If a consumer reconnects to the message broker, will it receive the messages that were sent while it was disconnected?
+
+Scalability— How scalable is the message broker?
+
+Latency— What is the end-to-end latency?
+
+Competing consumers— Does the message broker support competing consumers?
+
+
+Each broker makes different trade-offs. 
+
+For example, a very low-latency broker(Kafka) might not preserve ordering, make no guarantees to deliver messages, and only store messages in memory. 
+
+A messaging broker that guarantees delivery and reliably(Rabbit MQ) stores messages on disk will probably have higher latency.
 
 
 https://microservices.io/patterns/communication-style/messaging.html
