@@ -81,11 +81,29 @@ A messaging broker that guarantees delivery and reliably(Rabbit MQ) stores messa
 
 RabbitMQ vs Kafka
 
-What is the differences between RabbitMQ and Kafka? A
+What is the differences between RabbitMQ and Kafka? 
 
 Kafka -> Dumb Broker, Smart Consumer to read its buffer
 
 RabbitMQ -> Smart Broker, Dumb Consumer to read its buffer
 
+**Distributed**
+RabbitMQ- is not decentralized.
+Kafka - distributed
+
+
+**Message Ordering**
+Queues in RabbitMQ are ordered collections of messages. Messages are enqueued and dequeued (consumed) in the FIFO manner, although priority queues, sharded queues and other features may affect this.
+First of all, Kafka only guarantees message ordering within a partition, not across partitions. This places a burden on the producers and consumers to follow certain Kafka design patterns to ensure ordering.
+https://stackoverflow.com/questions/48448066/how-does-kafka-guarantee-message-ordering-as-processed-by-consumers-across-parti
+
+**Durability**
+Durable queues are persisted to disk and thus survive broker restarts. Queues that are not durable are called transient. Not all scenarios and use cases mandate queues to be durable.
+
+Durability of a queue does not make messages that are routed to that queue durable. If broker is taken down and then brought back up, durable queue will be re-declared during broker startup, however, only persistent messages will be recovered
+RabbitMQ is durable nut kafka is highly durable.
+Similarities:
+Kafka now has transactions support like RabbitMQ. Both of them are reliable/persistence means -  messages are persisted to disk and able to survive broker crashes. Both have failover/High Availability
 
 https://microservices.io/patterns/communication-style/messaging.html
+https://www.rabbitmq.com/queues.html
