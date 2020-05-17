@@ -84,7 +84,6 @@ class Sandwich {
 **When we have a class with multiple constructors, we need to explicitly add the @Autowired annotation to any one of the constructors so that Spring knows which constructor to use to inject the dependencies.**
 or we can add @Autowired(required=false) and spring will try to satisfy as many dependencies as possible.
 
-_**Autowire**_- In case of disambiguation in args, Spring resolves each argument primarily **by type**, followed **by name of the attribute** and **index** .
 
 
 
@@ -201,11 +200,32 @@ public class Store {
     private Item item;
 }
 
-
-
+_**Autowire**_- In case of disambiguation in args, Spring resolves each argument primarily **by type**, followed **by name of the attribute** and **index** .
 
 type -> name -> constructor
+
+## Circular Dependencies in Spring
+
+when having a circular dependency, Spring cannot decide which of the beans should be created first, since they depend on one another. In these cases, Spring will raise a BeanCurrentlyInCreationException while loading context.
+
+It can happen in Spring when using constructor injection; if you use other types of injections you should not find this problem since the dependencies will be injected when they are needed and not on the context loading.
+
+
+
+Solution:
+
+**Setter dependency-**
+**If Object A and B are dependent each other i.e A is depends ob B and vice-versa. Spring throws ObjectCurrentlyInCreationException while creating objects of A and B bcz A object cannot be created until B is created and vice-versa. So spring can resolve circular dependencies through setter-injection. Objects constructed before setter methods invoked.**
+https://www.baeldung.com/circular-dependencies-in-spring
+
+_**Use @Lazy**_
+
+_**Use Field Injection**_
+
 ## Lazy Initialized Beans
+
+
+
 
 By default, the container creates and configures all singleton beans during initialization. To avoid this, you can use the lazy-init attribute with value true on the bean configuration:
 
