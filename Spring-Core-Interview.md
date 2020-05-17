@@ -113,7 +113,10 @@ Constructor injection helps us to identify if our bean is dependent on too many 
 ## Constructor injection and Immutability & Multithreading
 
 **Constructor injection allows injecting values to immutable fields and makes testing easier.**
-**Constructor injection helps in creating immutable objects because a constructor’s signature is the only possible way to create objects. Once we create a bean, we cannot alter its dependencies anymore. With setter injection, it’s possible to inject the dependency after creation, thus leading to mutable objects which, among other things, may not be thread-safe in a multi-threaded environment and are harder to debug due to their mutability.**
+**Constructor injection helps in creating immutable objects because a constructor’s signature is the only possible way to create objects. Once we create a bean, we cannot alter its dependencies anymore. ****With setter injection, it’s possible to inject the dependency after creation****, thus leading to mutable objects which, among other things, may not be thread-safe in a multi-threaded environment and are harder to debug due to their mutability.**
+
+**By using setter injection, you can override certain dependency which is not possible with constructor injection because every time you call the constructor, a new object is gets created.**_
+
 
 What About Optional Dependencies?
 With setter injection, Spring allows us to specify optional dependencies by adding @Autowired(required = false) to a setter method. This is not possible with constructor injection since the required=false would be applied to all constructor arguments.
