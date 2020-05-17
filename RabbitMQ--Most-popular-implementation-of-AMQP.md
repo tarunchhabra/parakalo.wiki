@@ -195,6 +195,9 @@ But no only that flexible, because if you are using RabbitMQ, you will be able t
 
 **RabbitMQ allows multiple connection channels inside a single TCP connection in order to remove the overhead of opening a large number of TCP connections to the message broker.**
 
+https://medium.com/faun/rabbitmq-connection-vs-channel-aed1188a7f3a
+
+
 ## Ref:
 https://medium.com/faun/rabbitmq-connection-vs-channel-aed1188a7f3a
 
