@@ -210,6 +210,8 @@ https://medium.com/faun/rabbitmq-connection-vs-channel-aed1188a7f3a
 
 
 ## Ref:
+https://www.cloudamqp.com/blog/2015-05-18-part1-rabbitmq-for-beginners-what-is-rabbitmq.html
+
 https://medium.com/faun/rabbitmq-connection-vs-channel-aed1188a7f3a
 
 https://medium.com/ryans-dev-notes/learning-rabbitmq-3f59d11f66b4
@@ -218,6 +220,7 @@ https://medium.com/swlh/a-quick-guide-to-understanding-rabbitmq-amqp-ba25fdfe421
 
 https://medium.com/faun/rabbitmq-an-introduction-b84370fcf31
 
+https://medium.com/ryans-dev-notes/learning-rabbitmq-3f59d11f66b4
 
 https://www.rabbitmq.com/distributed.html
 
