@@ -29,15 +29,19 @@ HTTP — you’re probably familiar with this one. It is not a messaging protoco
 
 ## RabbitMQ implement this characteristics:
 
-Security —support authentication, authorization, LDAP, and TLS via RabbitMQ plugins.
+**Security **—support authentication, authorization, LDAP, and TLS via RabbitMQ plugins.
 
-Reliability — confirms the message was successfully delivered to the message broker and confirms that the message was successfully processed by the consumer. RabbitMQ also have a builtin clustering feature that results to high availability, and scalability. There’s also an option to make your data persistent so the message wont be lost in case the broker quits or crashes.
+Persistence- Messages are 
 
-Interoperability — message is transfer as stream of bytes so any clients can operate on it. RabbitMQ supports a lot of client libraries and and dev tools, in different programming languages.
+**Reliability** — **confirms the message was successfully delivered to the message broker and confirms that the message was successfully processed by the consumer**. RabbitMQ also have a builtin clustering feature that results to high availability, and scalability. There’s also an option to make your data persistent so the message wont be lost in case the broker quits or crashes.
 
-Open and Standard — aside from following the open standards of AMQP, RabbitMQ is open source and anyone can contribute to make it better.
+**Interoperability** — message is transfer as stream of bytes so any clients can operate on it. RabbitMQ supports a lot of client libraries and and dev tools, in different programming languages.
 
+**Open and Standard **— aside from following the open standards of AMQP, RabbitMQ is open source and anyone can contribute to make it better.
 
+**Ordering-** RabbitMQ preserves the delivery order of messages.
+
+**Delivery Guarantees-** It offers at-most once and at-least once but not exactly-once(offered by Kafka).
 
 ## **Here’s how it works:**
 
