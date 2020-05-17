@@ -31,9 +31,14 @@ HTTP — you’re probably familiar with this one. It is not a messaging protoco
 
 **Security **—support authentication, authorization, LDAP, and TLS via RabbitMQ plugins.
 
-Persistence- Messages are 
+**Persistence**- Messages are persisted to database abd able to survive broker crashes.
+First, some background: both persistent and transient messages can be written to disk. Persistent messages will be written to disk as soon as they reach the queue, while transient messages will be written to disk only so that they can be evicted from memory while under memory pressure. Persistent messages are also kept in memory when possible and only evicted from memory under memory pressure. 
 
 **Reliability** — **confirms the message was successfully delivered to the message broker and confirms that the message was successfully processed by the consumer**. RabbitMQ also have a builtin clustering feature that results to high availability, and scalability. There’s also an option to make your data persistent so the message wont be lost in case the broker quits or crashes.
+
+**Durability** - Durable queues are persisted to disk and thus survive broker restarts. Queues that are not durable are called transient. Not all scenarios and use cases mandate queues to be durable.
+
+Durability of a queue does not make messages that are routed to that queue durable. If broker is taken down and then brought back up, durable queue will be re-declared during broker startup, however, only persistent messages will be recovered RabbitMQ is durable nut kafka is highly durable.
 
 **Interoperability** — message is transfer as stream of bytes so any clients can operate on it. RabbitMQ supports a lot of client libraries and and dev tools, in different programming languages.
 
