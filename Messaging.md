@@ -36,7 +36,7 @@ Message brokers act as a hub to route appropriate messages to appropriate destin
 
 In a nutshell, a Message Broker routes appropriate messages to their appropriate destinations, similar to the way a Telephone Switching Office works.
 
-Examples- Apache Kafka(Topic), Rabbit MQ(Exchange and Queues), AWS Kinesis(Streams), AWS SQS(Queue)- SQL only supports P2P
+Examples- Apache Kafka(Topic), Rabbit MQ(Exchange and Queues), AWS Kinesis(Streams), AWS SQS(Queue)- SQS only supports P2P
 
 
 Advantages of Messaging:
