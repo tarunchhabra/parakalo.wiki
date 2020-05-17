@@ -4,7 +4,13 @@ RabbitMq- is a message-queueing software called message broker or queue manager 
 
 AMQP is the core protocol for RabbitMQ (a Message Broker), but it also supports STORM, MQTT and HTTP through the use of plugins.
 
-AMQP (Advanced Message Queuing Protocol)- a binary application layer protocol, designed to efficiently support a wide variety of messaging applications and communication patterns. It assists in the development of distributed, fault-tolerant and asynchronous applications.
+AMQP (Advanced Message Queuing Protocol)- a binary application layer protocol, designed to efficiently support a wide variety of messaging applications and communication patterns. It assists in the development of distributed, fault-tolerant and asynchronous applications. It provides wide range of features related to messaging, including-
+ 
+Reliable queuing
+topic-based pub-sub messaging
+flexible routing
+transactions
+security
 
 STOMP — a simple text based messaging protocol
 
@@ -43,6 +49,13 @@ So that the message can be received from the producer to the exchange and then a
 Afterwards, the message will be picked up and consumed from the queue; this is called ‘Consuming’.
 
 By having a more complex application we would have multiple queues. So the messages (exchange) will send it in the multiple queues.
+
+Messages are routed through exchanges (message routing agents) before arriving at queues. Hence it gives more control and flexibility over message routing. The exchange takes different message attributes into account, such as routing key, header attributes,. depending on the exchange type.
+
+
+Binding: link that is set between a queue and an exchange.
+
+Routing Key: message attribute based on which routing will happen.
 
 **Steps:**
 The producer publishes a message to the exchange and identifies the routing key.
