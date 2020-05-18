@@ -190,6 +190,11 @@ Note that it’s bad practice to mix injection types on a single class as it mak
 ## Autowiring Dependencies
 
 Wiring allows the Spring container to automatically resolve dependencies between collaborating beans by inspecting the beans that have been defined.
+@Autowired can be used for-
+
+Setter Injection
+Constructor Injection
+Field Injection
 
 
 There are four modes of autowiring a bean using an XML configuration:
@@ -226,9 +231,29 @@ public class Store {
     private Item item;
 }
 
-_**Autowire**_- In case of disambiguation in args, Spring resolves each argument primarily **by type**, followed **by name of the attribute** and **index** .
+**Autowire** - In case of disambiguation in args, Spring resolves each argument primarily **by type**, followed **by name of the attribute** and **index** .
 
-type -> name -> constructor
+**type -> name -> constructor**
+
+
+**@Autowire annotation has order of precedence in case of both setter and field injection:**
+
+Match by Type
+Match by Qualifier
+Match by Name
+
+
+## how to use the @Autowired annotation in abstract classes.
+
+First, an abstract class isn't component-scanned since it can't be instantiated without a concrete subclass.
+
+**When we use @Autowired on a setter method, we should use the final keyword, so that the subclass can't override the setter method. Otherwise, the annotation won't work as we expect.**
+
+**We can't use @Autowired on a constructor of an abstract class.**
+
+Spring doesn't evaluate the @Autowired annotation on a constructor of an abstract class. Instead, we should use @Autowired on the constructor of the subclass.
+
+https://www.baeldung.com/spring-autowired-abstract-class
 
 ## Circular Dependencies in Spring
 
@@ -273,5 +298,7 @@ As a consequence, the item1 bean will be initialized only when it's first reques
 
 
 https://www.baeldung.com/inversion-control-and-dependency-injection-in-spring
+
 https://www.baeldung.com/constructor-injection-in-spring
 https://reflectoring.io/constructor-injection/
+https://www.baeldung.com/spring-annotations-resource-inject-autowire
