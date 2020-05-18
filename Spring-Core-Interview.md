@@ -1,43 +1,64 @@
-IOC- 
+## IOC- 
 
-IOC can be achieved through various mechanisms such as: **Strategy design pattern, Service Locator pattern, Factory pattern, and Dependency Injection (DI).**
+Inversion of Control is a principle in software engineering by which the control of objects or portions of a program is transferred to a container or framework.
 
-
-Th**e advantages of Spring based architecture**:
-
-decoupling the execution of a task from its implementation
-
-making it easier to switch between different implementations
-
-greater modularity of a program
-
-greater ease in testing a program by isolating a component or mocking its dependencies and allowing components to communicate through contracts
+IOC can be achieved through various mechanisms such as: **Strategy design pattern, 
+Service Locator pattern, 
+Factory pattern, and 
+Dependency Injection (DI).**
 
 
-**Dependency Injection**
+**The advantages of Spring based architecture**:
+
+**decoupling the execution of a task from its implementation**
+
+making it **easier to switch between different implementations**
+
+**greater modularity** of a program
+
+**greater ease in testing** a program by isolating a component or mocking its dependencies and allowing components to communicate through contracts
+
+
+## **Dependency Injection**
 
 Dependency Injection, is a general concept stating that **you do not create your objects manually but instead describe how they should be created. An IoC container will instantiate required classes**.
 
 **DI is a pattern through which to implement IoC**, where the control being inverted is the setting of object's dependencies.
 
+**Dependency**: An object usually requires objects of other classes to perform its operations. We call these objects dependencies.
+**Injection**: The process of providing the required dependencies to an object.
+
 The act of connecting objects with other objects, or “injecting” objects into other objects, is done by an assembler rather than by the objects themselves.
 
-DI results in Modularity and Loose coupling between class and its dependencies.
 
 
-** How Can We Inject Beans in Spring?**
+**DI results in Modularity and Loose coupling between class and its dependencies.**
+
+## The Spring IoC Container
+
+In the Spring framework, the IoC container is represented by the interface ApplicationContext. The Spring container is responsible for instantiating, configuring and assembling objects known as beans, as well as managing their lifecycle.
+
+The Spring framework provides several implementations of the ApplicationContext interface — ClassPathXmlApplicationContext and FileSystemXmlApplicationContext for standalone applications, and WebApplicationContext for web applications.
+
+**In order to assemble beans, the container uses configuration metadata, which can be in the form of XML configuration or annotations.**
+
+_**Dependency Injection in Spring can be done through constructors, setters or fields.**_
+
+## ** How Can We Inject Beans in Spring?**
+
 A few different options exist:
 
 Setter Injection
 Constructor Injection
-Field Injection
+Field Injection (autowire)
+
 The configuration can be done using XML files or annotations.
 
 
 
-## Constructor Injection
+## ## Constructor Injection
 
-In constructor-based injection, the dependencies required for the class are provided as arguments to the constructor
+In constructor-based injection, the **dependencies required for the class are provided as arguments to the constructor**
 
 Constructor-Based Dependency Injection within Spring – means that **required components are passed into a class at the time of instantiation.**
 
@@ -60,7 +81,7 @@ class Cake {
 }
 
 
-Before Spring 4.3, we had to add an @Autowired annotation to the constructor. With newer versions, this is optional if the class has only one constructor.
+Before Spring 4.3, we had to add an @Autowired annotation to the constructor. With newer versions, **this is optional if the class has only one constructor.**
 
 In the Cake class above, since we have only one constructor, we don’t have to specify the @Autowired annotation. Consider the below example with two constructors:
 
@@ -81,16 +102,21 @@ class Sandwich {
   }
   ...
 }
+
 **When we have a class with multiple constructors, we need to explicitly add the @Autowired annotation to any one of the constructors so that Spring knows which constructor to use to inject the dependencies.**
 or we can add @Autowired(required=false) and spring will try to satisfy as many dependencies as possible.
 
 
 
 
-## Setter-Based Dependency Injection
+## ## Setter-Based Dependency Injection
 
 
 For setter-based DI, **the container will call setter methods of our class, after invoking a no-argument constructor **or no-argument static factory method to instantiate the bean. 
+
+In setter-based injection, we provide the required dependencies as field parameters to the class and the values are set using the setter methods of the properties. We have to annotate the setter method with the @Autowired annotation.
+
+
 
 Constructor-based and setter-based types of injection can be combined for the same bean.
 
@@ -123,6 +149,22 @@ With setter injection, Spring allows us to specify optional dependencies by addi
 We can still provide optional dependencies with constructor injection using Java's Optional type.
 
 
+## Field-Based Dependency Injection
+
+With field-based injection, Spring assigns the required dependencies directly to the fields on annotating with @Autowired annotation.
+
+In case of Field-Based DI, we can inject the dependencies by marking them with an @Autowired annotation
+
+public class Store {
+    @Autowired
+    private Item item; 
+}
+While constructing the Store object, if there's no constructor or setter method to inject the Item bean, the container will use reflection to inject Item into Store.
+
+**Drawbacks of field based:**
+
+This method uses reflection to inject the dependencies, which is costlier than constructor-based or setter-based injection.
+
 What will happen if we add @Autowired to both, a field and a setter? Which method will Spring use to inject the dependency?
 
 @Component
@@ -144,22 +186,6 @@ class Pizza {
 In the above example, we have added the @Autowired annotation to both the setter and the field. In this case, Spring injects dependency using the setter injection method.
 
 Note that it’s bad practice to mix injection types on a single class as it makes the code less readable.
-
-
-## Field-Based Dependency Injection
-
-In case of Field-Based DI, we can inject the dependencies by marking them with an @Autowired annotation
-
-public class Store {
-    @Autowired
-    private Item item; 
-}
-While constructing the Store object, if there's no constructor or setter method to inject the Item bean, the container will use reflection to inject Item into Store.
-
-**Drawbacks of field based:**
-
-This method uses reflection to inject the dependencies, which is costlier than constructor-based or setter-based injection.
-
 
 ## Autowiring Dependencies
 
@@ -243,5 +269,5 @@ As a consequence, the item1 bean will be initialized only when it's first reques
 
 
 https://www.baeldung.com/inversion-control-and-dependency-injection-in-spring
-
+https://www.baeldung.com/constructor-injection-in-spring
 https://reflectoring.io/constructor-injection/
