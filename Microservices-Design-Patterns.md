@@ -4,6 +4,11 @@
 https://www.javacodegeeks.com/2015/04/microservice-design-patterns.html
 
 
+Service Replication - k8s
+Dependency resolution- nexus
+failover and resiliency 0 Circuit breaker
+Service monitoring, alerts and events- ELK
+
 
 Service Discovery- Eureka or Consul 
 Edge Server/Api Gateway- Zuul
