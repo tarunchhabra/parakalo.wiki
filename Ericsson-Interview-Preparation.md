@@ -8,7 +8,7 @@ I need to demonstrate the team lead capability by decision making, taking pressu
 Topic to prepare:
 
 Java Core-
-Jakarta EE- EJB, CDI, JMS, JPA, JTA
+Jakarta EE- JNDI, EJB, CDI, JMS, JPA, JTA, JSON-P, JSON-B
 K8s basic
 Docker- basic
 Microservices pattern
