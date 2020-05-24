@@ -1,3 +1,8 @@
+Microservices = OA - ESB - SOAP - Centralized Governance/persistence + REST/HTTP + CI/CD + DevOps + Containers + Paas and Cloud
+
+Convay's Law
+
+
 http://progressivecoder.com/microservices-architecture/
 http://progressivecoder.com/from-monolith-to-microservices/
 
