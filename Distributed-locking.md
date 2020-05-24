@@ -31,3 +31,5 @@ _**Locks are important for correctness, and that it is a serious bug if two diff
 https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html
 
 https://docs.hazelcast.org/docs/3.2/manual/html/lock.html
+
+https://docs.hazelcast.org/docs/3.6/manual/html-single/index.html#hazelcast-clusters
