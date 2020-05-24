@@ -1,0 +1,19 @@
+I think they majorly use legacy and JavaEE.
+They are transforming products to microservices.
+
+Telco experience prederable to them.
+
+I need to demonstrate the team lead capability by decision making, taking pressure calmly, acting smart, good communication, by clearly explaining to interviewers.
+
+Topic to prepare:
+
+Java Core-
+Jakarta EE- EJB, CDI, JMS, JPA, JTA
+K8s basic
+Docker- basic
+Microservices pattern
+Distributed system concepts- scalability, distributed caching specially coherence
+Ericsson product names
+Amdocs Product info
+Application sever- Weblogic, Websphere, Glassfish, Jboss, Wildfly(undertsnad basic)
+Spring- revise core boot JPA
