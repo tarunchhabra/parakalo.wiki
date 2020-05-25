@@ -16,13 +16,13 @@ Annotation + Java code = Managed component
 
 => CDI turns DI into a no-brainer process, boiled down to just decorating the service classes with a few simple annotations, and defining the corresponding injection points in the client classes.
 
-- Basic Injection- @Inject, @Qualifier, @Stereotype, @Named, @Produces, @Disposes
+- **Basic Injection- @Inject, @Qualifier, @Stereotype, @Named, @Produces, @Disposes**
 
 => First, we must place a “beans.xml” file in the “src/main/resources/META-INF/” folder. Even if this file doesn't contain any specific DI directives at all, it's required for getting CDI up and running:
 
 use beans.xml with bean-discovery-mode= "all"
 
-- managed bean- @Dependent
+- **managed bean- @Dependent**
 
 - to use these bean @Inject with constructor injection.  it's also possible to inject a service by using the 
 @Inject annotation in fields (field injection) and setters (setter injection)
