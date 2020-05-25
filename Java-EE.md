@@ -27,10 +27,12 @@ use beans.xml with bean-discovery-mode= "all"
 - to use these bean @Inject with constructor injection.  it's also possible to inject a service by using the 
 @Inject annotation in fields (field injection) and setters (setter injection)
 
-@Inject can be used to inject EJB beans or CDI managed beans or produced beans.
+**@Inject can be used to inject EJB beans or CDI managed beans or produced beans.**
 
 - Context management-@RequestScoped , @SessionScoped, @ApplicationScoped, @ViewScoped, @TransactionScoped , @FlowScoped
+
 - Lightweight events -Events, @Observes
+
 - Interceptors/Decorators- @Interceptor , @Decorator
 
 - Improved testability - Arquillian
@@ -38,7 +40,6 @@ use beans.xml with bean-discovery-mode= "all"
 => **Weld is the reference implementation of CDI: Contexts and Dependency Injection for the Java EE Platform**
 
 web profile- servlet and EJB 3.2
-
 
 **https://www.baeldung.com/java-ee-cdi**
 
@@ -48,11 +49,11 @@ web profile- servlet and EJB 3.2
 
 **This method provides a more semantic way of injecting services, by binding a meaningful name to an implementation**
 
-@Named- provides name to a java component
+**@Named- provides name to a java component**
 
-@Produces - is like @Bean annotation of spring.
+**@Produces - is like @Bean annotation of spring. We don't need to put like @Configuation on factory classes in which these objects are created.**
 
-CDI supports the use of custom qualifiers for qualifying dependencies and solving ambiguous injection points.
+**CDI supports the use of custom qualifiers using @Qualifier for qualifying dependencies and solving ambiguous injection points.**
 
 ## cdi-portable-extension
 
