@@ -28,6 +28,9 @@ POJON + Annotations.
 
 @Transnational
 
+Create interface and mark it with @Remote/@Local
+Create impl class implementing this interface and put @stateless/@stateful/@Singleton on it
+In client class declare ejb with @EJB on it.
 
 
 
@@ -40,6 +43,12 @@ POJON + Annotations.
 So, Stateful session beans can maintain state with multiple clients, and the task is not shared among clients
 
 **When the communication between the client and bean ends, the Session Bean also terminates.**
+
+Note: Stateful Session beans cannot use instance pooling because a bean instance is tied to a client for the life of the bean's service to the client.
+For efficient resource management, most EJB containers imlement the passivation mechanism when dealing wit stateful beans.
+
+It is a 2 step process: passivation and activation
+
 
 Can be used to solve producer-consumer type problems
 
@@ -91,14 +100,60 @@ _**The container maintains a pool of Stateless Beans and these instances can be 
 Since stateless beans don't have any state per client, they are better performance wise
 
 They can handle multiple requests from multiple clients in parallel and
-Can be used for retrieving objects from databases
+
+**Can be used for retrieving objects from databases**
+
+https://stackoverflow.com/questions/26309050/how-is-state-of-instance-variables-of-a-stateless-bean-preserved-for-next-invoca
+
+## Singleton Session Beans
+
+A Singleton Session Bean **maintains the state of the bean for the complete lifecycle of the application.**
+
+Singleton Session Beans are similar to Stateless Session Beans but only **one instance of the Singleton Session Bean is created in the whole application and does not terminates until the application is shut down**.
+
+The **single instance of the bean is shared between multiple clients and can be concurrently accessed**.
+
+https://stackoverflow.com/questions/14464823/difference-between-stateless-and-singleton
+
+
+
+
+
+
+
+@Lock- for concurrency control in EJB. Using @Local means the bean is accessed within the same applicatio
+
+@Remote-  allows us to call the EJB remotely.
+
+@Startup- to inform the EJB container to initialize the bean at the startup. This is called eager initialization. If we don't use @Startup, the EJB container determines when to initialize the bean.
+
+
+@DependsOn- to define our bean's dependency on other Session Beans and using this we can define multiple Session Beans to initialize the data and load the beans in the specific order.
+
+
+
+@Singleton
+@Startup
+@DependsOn({"DependentBean1", "DependentBean2"}) 
+public class CountryStateCacheBean implements CountryState { 
+    ...
+}
+
+
+@PostConstruct-  makes a lifecycle callback method.  it'll be called by the container upon instantiation of the bean:
+
+
+
+
+## concurrency management of Singleton Session Bean
+
+
+
+
+
 @Asynchronous
 
 @Schedule
-
-@Lock- for concurrency control in EJB
-
-@Remote
 
 both below are security annotations
 
