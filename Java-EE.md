@@ -37,10 +37,8 @@ use beans.xml with bean-discovery-mode= "all"
 
 => **Weld is the reference implementation of CDI: Contexts and Dependency Injection for the Java EE Platform**
 
-
 web profile- servlet and EJB 3.2
 
-Weld is the reference implementation of CDI: Contexts and Dependency Injection for the Java EE Platform
 
 **https://www.baeldung.com/java-ee-cdi**
 
