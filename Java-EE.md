@@ -12,6 +12,8 @@ Annotation + Java code = Managed component
 
 # CDI- context dependency Injection similar to spring core- used for dependency injection
 
+main annotations- @Named,( @Default, @Alternative) ,  @Inject, @Produces 
+
 => It allows us to **manage the lifecycle of stateful components** via domain-specific lifecycle contexts and inject components (services) into client objects in a type-safe way.
 
 => CDI turns DI into a no-brainer process, boiled down to just decorating the service classes with a few simple annotations, and defining the corresponding injection points in the client classes.
@@ -79,12 +81,21 @@ JOSN uspport- json-p, json-b
 
 
 
-EJB- 
-
-EJB managed beans have transaction, pooling, transaction capabilities
-
-@Stateless
 
 
 JPA-
 @Transactional
+
+
+======================================================================
+
+Resources:
+
+Concepts:
+https://learning.oreilly.com/videos/modern-java-ee/9781491941621/9781491941621-video234850
+
+detailed:
+https://learning.oreilly.com/videos/learning-java-ee/9781788831130/9781788831130-video1_2
+
+with baeldung examples:
+https://learning.oreilly.com/videos/java-ee-8/9781788622189/9781788622189-video1_6
