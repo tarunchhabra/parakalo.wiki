@@ -27,6 +27,8 @@ use beans.xml with bean-discovery-mode= "all"
 - to use these bean @Inject with constructor injection.  it's also possible to inject a service by using the 
 @Inject annotation in fields (field injection) and setters (setter injection)
 
+**@Inject == @Autowired**
+
 **@Inject can be used to inject EJB beans or CDI managed beans or produced beans.**
 
 - Context management-@RequestScoped , @SessionScoped, @ApplicationScoped, @ViewScoped, @TransactionScoped , @FlowScoped
