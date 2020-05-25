@@ -23,12 +23,14 @@ Annotation + Java code = Managed component
 use beans.xml with bean-discovery-mode= "all"
 
 - managed bean- @Dependent
-- to use these bean @Inject with constructor injection.  it's also possible to inject a service by using the @Inject annotation in fields (field injection) and setters (setter injection)
+
+- to use these bean @Inject with constructor injection.  it's also possible to inject a service by using the 
+@Inject annotation in fields (field injection) and setters (setter injection)
+
 @Inject can be used to inject EJB beans or CDI managed beans or produced beans.
 
 - Context management-@RequestScoped , @SessionScoped, @ApplicationScoped, @ViewScoped, @TransactionScoped , @FlowScoped
-- scopes
--Lightweight events -Events, @Observes
+- Lightweight events -Events, @Observes
 - Interceptors/Decorators- @Interceptor , @Decorator
 
 - Improved testability - Arquillian
