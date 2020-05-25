@@ -77,6 +77,7 @@ public class StatefulEJB {
 
 ## Creating a StateLESS EJB-
 
+A stateless session bean is a type of enterprise bean which is commonly used to do independent operations. It does not have any associated client state, but it may preserve its instance state.
 
 **A Stateless Session Bean doesn't maintain any conversational state with the client. The bean contains the state specific to the client only till the duration of method invocation.**
 **Consecutive method invocations are independent unlike with the Stateful Session Bean.**
@@ -86,6 +87,7 @@ _**The container maintains a pool of Stateless Beans and these instances can be 
 
 
 **Stateless session beans maintain no state with the client. For this reason, they can be used to create a pool of objects which interact with multiple clients**
+
 Since stateless beans don't have any state per client, they are better performance wise
 
 They can handle multiple requests from multiple clients in parallel and
