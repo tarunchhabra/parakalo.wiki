@@ -1,2 +1,0 @@
-ACID
-Isolation levels
