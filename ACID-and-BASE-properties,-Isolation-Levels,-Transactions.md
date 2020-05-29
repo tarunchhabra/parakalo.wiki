@@ -114,4 +114,29 @@ UserTransaction: This interface allows an application program to demarcate and c
 XAResource: The purpose of this interface is to allow a transaction manager to work with resource managers for XA-compliant resources
 
 
+## Transaction Intro 
+
 https://www.baeldung.com/transactions-intro
+
+## JTA transactions (declarative and programmative)
+
+https://www.baeldung.com/jee-jta
+
+## Spring Transactions Using Declarative way
+
+https://www.baeldung.com/transaction-configuration-with-jpa-and-spring
+
+
+## Transactional Annotations: Spring vs. JTA
+
+https://www.baeldung.com/spring-vs-jta-transactional
+
+
+## Programmatic Transaction Management in Spring
+
+https://www.baeldung.com/spring-programmatic-transaction-management
+
+
+## Transaction Propagation and Isolation in Spring @Transactional
+
+https://www.baeldung.com/spring-transactional-propagation-isolation
