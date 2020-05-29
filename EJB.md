@@ -36,7 +36,7 @@ A **@Remote** annotated bean can be accessed from a different application, i.e. 
 
 -Services
 
-@Transactional
+@Transactional- Enterprise JavaBeans use Java Transaction API (JTA) for managing transactions. 
 
 Create interface and mark it with @Remote/@Local
 Create impl class implementing this interface and put @stateless/@stateful/@Singleton on it
