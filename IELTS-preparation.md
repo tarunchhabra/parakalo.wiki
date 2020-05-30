@@ -28,9 +28,32 @@ Ex- I will meet Sarah today.
 
 # Listening
 
-**Question Types- Fill in the Blanks, MCQ with3-4 options, List selection - select 2 from a list of 6 options **
+Tips: https://www.youtube.com/watch?v=q8qmJeBxk4Q
 
-Questions are given in the order in which reading flow will go.
+**Question Types- 
+FIB, 
+MCQ with 3-4 options,
+ List selection - select 2 from a list of 6 options,
+Map completion (Building plan, town plan, map of a town)
+Diagram Labeling ()
+Form Completion ()
+Note Completion ()
+FlowChart Completion
+SC,
+Summary completion (like a para)
+Short Answer questions
+Table completion**
+
+**Don't try to read, understand everything- focus on text related to question**
+
+**Read questions quickly**
+
+**Questions are given in the order in which reading flow will go.**
+
+**Listen very carefully**
+
+**Trap- answers that are changed- like time suggested 5pm then changed to 7pm- focus here to find the correct/final answer from the conversation.**
+
 - Write correct preposition like use at with time/location
 at - time, part of day (like meet me at noon), part of the week (like at weekend)
 at- place/location (meet me at the bus station)
@@ -74,5 +97,11 @@ examples-
 ## MCQ Questions in Listening
 - note how many option or title we need to find, 
 - focus on keyword what we need to find like **recommended, must, should**
-- paraphrase the keyword and then find answers accordingly.
-- 
+- paraphrase the keyword in question and also options then find answers accordingly.
+
+### Tips for MCQ 
+- Increase your vocab
+- Answer must be a letter not a word.
+
+
+
