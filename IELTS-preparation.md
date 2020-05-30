@@ -1,11 +1,12 @@
 Liz- https://www.youtube.com/channel/UCKPpfQUSfHhesyjbskDKSEg
 
+https://www.ielts.org/about-the-test/test-format
 
 Resources: http://ieltsliz.com/useful-websites-and-resources-for-ielts/
 
 Books- Cambridge Ielts-15 in June/July'20
 
-Reading 
+Reading sources-
 
 BBC News
 Documentaries
@@ -25,11 +26,13 @@ Preparation: https://www.youtube.com/watch?v=2TAhwbB8GKM
 
 Scoring- There is no negative marking in IELTS.
 
+ http://ieltsliz.com/ielts-band-scores/
+
 Format  of Exam-
 
 Reading(40  questions in 60 mins)
 Listening (30 questions in 30 mins)
-Writing (Task-1 Letter of 150 words and Task-2 Formal Essay of 250 words)
+Writing (Task-1 Letter of 150-200 words and Task-2 Formal Essay of 250-300 words)
 Speaking (Talk with examiner for 11-15 minutes)
 
 Practice listening English- American, British, Australian, another non-native
@@ -39,14 +42,110 @@ Focus on my problems-
 Be attentive and don't loose focus. Don't let your vague thoughts to distract your mind.
 Don't move your hand on your face or hairs so hat you do not loose the focus.
 
+Sample Questions: https://ieltsliz.com/100-ielts-essay-questions/
+Latest IELTS questions: https://ieltsliz.com/ielts-essay-topics-jan-2020/
+
+
+# Reading
+
+https://ieltsliz.com/ielts-reading-question-types/
+
+1) choose the correct heading for para A,B,C,D (https://ieltsliz.com/ielts-reading-matching-headings/)
+2) True, False, Not Given https://ieltsliz.com/true-false-not-given-ielts-reading-practice/
+3) Match para with one line sentence
+4) Summary/para completion https://ieltsliz.com/food-ielts-summary-reading-practice/
+5) Sentence Completion https://ieltsliz.com/ielts-reading-practice-sentence-completion/
+6) Multiple choice questions https://ieltsliz.com/ielts-reading-multiple-choice-question/
+7) List selection - select 2 from a list of 6 options, (I am facing problem in this type...whether to write on notepad or mark)
+8) Choose a title  https://ieltsliz.com/ielts-reading-choosing-a-title/
+9) Match sentence ending  http://ieltsliz.com/matching-sentence-endings-ielts-reading-practice/
 
 # Writing
 
+https://ieltsliz.com/ielts-writing-task-2/
+
+
+
+**Structure, Ideas, Grammar, Vocabulary**
+
 - Focus on pronunciation, grammar, tenses, singular/plural, Prepositions
+
 - Learn vocab (only that much which is needed for test in writing and speaking)
 
 
+
+
+
+Task-1 Letter 
+
+http://ieltsliz.com/ielts-writing-task-1-lessons-and-tips/
+
+can be Apology letter, Amendment letter, complaint letter, Letter to a friend, Invitation Letter
+
+Structure of Letter
+
+
+
+**Task-2 formal essay types-_ Opinion, Discussion, Advantage/Disadvantage, Direct Questions, Solutions_.**
+
+**Learn how to plan essay, format/structure of essay, how to write intro in different types of essay.**
+http://ieltsliz.com/ielts-writing-task-2/
+
+--** I am expected to write answer 25% marks but not the too much ideas only _focused ideas(directly on topic)_, supported ideas (explaining the focused idea). Put 1 idea in a paragraph.**
+
+**Essay should be logical, organised and easy to read.**
+
+### Structure of Formal Essay
+
+Intro
+2-3 para in body stating the central idea with supporting points
+Conclusion
+
+
+### How to write an introduction (50 words)
+
+- Paraphrase the statement in your tone
+- Then write the starting explaining the degree to which you agree with statement (start like... In my opinion)
+
+https://www.youtube.com/watch?v=YngqHl_BLOU
+
+### How to use Academic expression in essay
+
+Means writing other people's opinion.
+
+
+### use Linking words
+
+https://ieltsliz.com/linking-words-for-writing/
+
+**For Listing** - Firstly, secondly, thirdly, lastly, finally, 
+
+additionally, in addition, as well as, not only...but also, moreover, furthermore
+
+for example, for instance, such as , namely, to illustrate
+
+as a result, consequently, therefore, thus, hence, so
+
+**For Highlighting and Stressing-** particularly, especially, clearly, specifically
+
+**For Contrast-** However, nonetheless, even though, although, but, despite, in spite of, still, on the other hand, alternatively, in comparison
+
+**For Reason and causes-** Because, Owing to, Due to, Since, As
+
+**To give opinion- ** I believe, I admiy, I disagree, I agree/concur
+
+
+
+
+
+**Avoid-** https://ieltsliz.com/ielts-writing-tips-sentences-to-avoid/
+
+http://ielts-yasi.englishlab.net/WRITING_BLOG_3.htm
+
+
 # Speaking
+
+Fluency, Vocab, Grammar, Pronunciation matters
 
 In Speaking, learn to speak slowly so that listener can understand clearly. Remove your temtation to use filler words like umm, ahh, ohh,ouuu
 
@@ -57,26 +156,56 @@ https://www.youtube.com/watch?v=PzDZipFu4uk
 https://www.youtube.com/watch?v=dzTSh7zwRIM
 
 
+Read about IELTS speaking topic list (Liz)
 
-Ex- I will meet Sarah today.
+
+**linking-words-for-ielts-speaking**
+
+https://ieltsliz.com/linking-words-for-ielts-speaking/
+
+Speaking Test steps:
+
+Greeting
+1- Q & A 4 mins
+2- a talk for 1-2 mins rounding off questions
+3- Discussion on a topic
+
+
+Tips, sample topics  and Real topics- http://ieltsliz.com/ielts-speaking-free-lessons-essential-tips/
+
 
 # Listening
+
+4 sections: 2 speakers -> 1 speaker -> 3-4 speakers -> one speaker about academic
+
 
 Tips: https://www.youtube.com/watch?v=q8qmJeBxk4Q
 
 **Question Types- 
 FIB, (Think- whether to write in online notepad or write answers directly)
+
 MCQ with 3-4 options,
+
 List selection - select 2 from a list of 6 options, (I am facing problem in this type...whether to write on notepad or mark)
+
 Map completion (Building plan, town plan, map of a town)
+
 Diagram Labeling ()
+
 Form Completion ()
+
 Note Completion ()
-FlowChart Completion
+
+Flow Chart Completion
+
 SC,
+
 Summary completion (like a para)
+
 Short Answer questions
-Table completion**
+
+Table completion
+**
 
 **Don't try to read, understand everything- focus on text related to question**
 
@@ -139,3 +268,8 @@ examples-
 
 
 
+
+
+########################################### Common Mistakes
+
+Countries and articles- https://ieltsliz.com/countries-and-using-the-answers/
