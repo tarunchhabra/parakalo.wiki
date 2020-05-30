@@ -1,5 +1,39 @@
 Liz- https://www.youtube.com/channel/UCKPpfQUSfHhesyjbskDKSEg
 
+
+Resources: http://ieltsliz.com/useful-websites-and-resources-for-ielts/
+
+Books- Cambridge Ielts-15 in June/July'20
+
+Reading 
+
+BBC News
+Documentaries
+New Scientist
+Scientific American
+NY Times
+Smithsonian
+
+Listening sources-
+
+BBC Radio
+Other radio
+Ted Talk
+
+
+Preparation: https://www.youtube.com/watch?v=2TAhwbB8GKM
+
+Scoring- There is no negative marking in IELTS.
+
+Format  of Exam-
+
+Reading(40  questions in 60 mins)
+Listening (30 questions in 30 mins)
+Writing (Task-1 Letter of 150 words and Task-2 Formal Essay of 250 words)
+Speaking (Talk with examiner for 11-15 minutes)
+
+Practice listening English- American, British, Australian, another non-native
+
 Focus on my problems- 
 
 Be attentive and don't loose focus. Don't let your vague thoughts to distract your mind.
@@ -31,9 +65,9 @@ Ex- I will meet Sarah today.
 Tips: https://www.youtube.com/watch?v=q8qmJeBxk4Q
 
 **Question Types- 
-FIB, 
+FIB, (Think- whether to write in online notepad or write answers directly)
 MCQ with 3-4 options,
- List selection - select 2 from a list of 6 options,
+List selection - select 2 from a list of 6 options, (I am facing problem in this type...whether to write on notepad or mark)
 Map completion (Building plan, town plan, map of a town)
 Diagram Labeling ()
 Form Completion ()
