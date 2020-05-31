@@ -180,6 +180,8 @@ Tips, sample topics  and Real topics- http://ieltsliz.com/ielts-speaking-free-le
 
 **Do NOT add any preposition which is not there in listening.**
 
+**Take benefit of spare time given before and after the questions.**
+
 4 sections: 2 speakers -> 1 speaker -> 3-4 speakers -> one speaker about academic
 
 
