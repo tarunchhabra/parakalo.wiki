@@ -2,6 +2,8 @@ Liz- https://www.youtube.com/channel/UCKPpfQUSfHhesyjbskDKSEg
 
 https://www.ielts.org/about-the-test/test-format
 
+# Test guidelines: https://www.ielts.org/-/media/publications/information-for-candidates/ielts-information-for-candidates-english-us.ashx
+
 Resources: http://ieltsliz.com/useful-websites-and-resources-for-ielts/
 
 Books- Cambridge Ielts-15 in June/July'20
@@ -78,15 +80,25 @@ https://ieltsliz.com/ielts-writing-task-2/
 
 Task-1 Letter 
 
-http://ieltsliz.com/ielts-writing-task-1-lessons-and-tips/
+https://ieltsliz.com/ielts-letter-writing-essential-tips/
 
-can be Apology letter, Amendment letter, complaint letter, Letter to a friend, Invitation Letter
+Application/Resignations(formal)
+Request(formal)
+Apology letter(formal/ semi-formal depending on authority) 
+Amendment letter(formal)
+complaint letter (formal)
+Letter to a friend(semi formal/persoanl)
+Informative
+Explanation
+Invitation Letter(semi-formal or personal)
 
 Structure of Letter
 
 
 
 **Task-2 formal essay types-_ Opinion, Discussion, Advantage/Disadvantage, Direct Questions, Solutions_.**
+
+https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-practice-tests/writing/general-training
 
 **Learn how to plan essay, format/structure of essay, how to write intro in different types of essay.**
 http://ieltsliz.com/ielts-writing-task-2/
@@ -153,6 +165,9 @@ Speaking samples- https://www.youtube.com/watch?v=3th2fIaDQQ4&list=PLsuhejYkZ347
 https://www.youtube.com/watch?v=PzDZipFu4uk
 
 ## Speaking 101-
+
+https://www.ielts.org/ielts-for-organisations/setting-ielts-entry-scores
+
 https://www.youtube.com/watch?v=dzTSh7zwRIM
 
 
@@ -177,6 +192,13 @@ Tips, sample topics  and Real topics- http://ieltsliz.com/ielts-speaking-free-le
 # Listening 
 
 **Listen each and every word very carefully.**
+ 
+**You will hear the word(s) you need to use in the recording. You will not need to change the form of the word(s) you hear.**
+
+**Pay attention to the word limit. For example, if you are asked to complete a sentence using NO MORE THAN TWO WORDS,**
+**and the correct answer is ‘leather coat’, the answer ‘coat made of leather’ would be incorrect.**
+
+**Pay attention to spelling and grammar: you will lose marks for mistakes**
 
 **Do NOT add any preposition which is not there in listening.**
 
@@ -281,3 +303,13 @@ examples-
 ########################################### Common Mistakes
 
 Countries and articles- https://ieltsliz.com/countries-and-using-the-answers/
+
+
+Tests
+
+https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-practice-tests
+
+https://www.ielts.org/usa/ielts-for-test-takers/ielts-practice-test
+
+Cambridge official guide
+IELTS 15 Tests
