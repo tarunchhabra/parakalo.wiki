@@ -178,6 +178,8 @@ Tips, sample topics  and Real topics- http://ieltsliz.com/ielts-speaking-free-le
 
 **Listen each and every word very carefully.**
 
+**Do NOT add any preposition which is not there in listening.**
+
 4 sections: 2 speakers -> 1 speaker -> 3-4 speakers -> one speaker about academic
 
 
