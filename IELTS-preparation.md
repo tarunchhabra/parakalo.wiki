@@ -2,13 +2,97 @@ Liz- https://www.youtube.com/channel/UCKPpfQUSfHhesyjbskDKSEg
 
 https://www.ielts.org/about-the-test/test-format
 
-# Test guidelines: https://www.ielts.org/-/media/publications/information-for-candidates/ielts-information-for-candidates-english-us.ashx
 
-Resources: http://ieltsliz.com/useful-websites-and-resources-for-ielts/
+# Official Resources
+
+https://takeielts.britishcouncil.org/take-ielts/prepare/books
+
+Sample questions 
+
+https://www.ielts.org/about-the-test/sample-test-questions
+
+Books
+
+https://takeielts.britishcouncil.org/take-ielts/prepare/books
+
+https://ieltsweekly.com/product/ielts-teacher-the-key-to-ielts-success/
+
+https://www.cambridge.org/gb/cambridgeenglish/catalog/cambridge-english-exams-ielts/official-ielts-practice-materials-1
+
+https://www.cambridge.org/gb/cambridgeenglish/catalog/cambridge-english-exams-ielts/official-ielts-practice-materials-2
+
+
+Official Guide Book
+
+https://www.cambridge.org/gb/cambridgeenglish/catalog/cambridge-english-exams-ielts/official-cambridge-guide-ielts
+
+Vocab
+
+https://www.cambridge.org/is/cambridgeenglish/catalog/cambridge-english-exams-ielts/cambridge-vocabulary-ielts
+
+
+
+# Tests
+
+## Official Test
+
+Ielts.org tests https://www.ielts.org/usa/ielts-for-test-takers/ielts-practice-test
+
+Ielts.org sample questions https://www.ielts.org/about-the-test/sample-test-questions
+
+## Cambridge Tests
+
+https://www.cambridge.org/gb/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts-14/ielts-14-authentic-practice-tests-academic-students-book-answers-without-audio?isbn=9781108717779&&format=PB
+
+https://www.cambridge.org/gb/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts-15
+
+
+
+## Unofficial test -
+
+IDP  = https://www.ieltsessentials.com/prepare/free-practice-tests
+
+BC = https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-practice-tests
+
+BC Road to IELTS Test = https://takeielts.britishcouncil.org/take-ielts/prepare/courses/road-ielts
+
+## For Tips- 
+
+https://www.cambridge.org/gb/cambridgeenglish/catalog/cambridge-english-exams-ielts/top-tips-ielts/top-tips-ielts-general-training-paperback-cd-rom?isbn=9781906438739&format=WW
+
+https://www.youtube.com/watch?v=Sn_copLxb_o&list=PLdjj8cg0hPb-_zM5CvJVm-DPO73OSclS8
+
+**Writing**: https://www.youtube.com/watch?v=pIclLPhqVIA
+
+**Listening**: https://www.youtube.com/watch?v=f-4FRJQtDWk
+
+**Speaking**: https://www.youtube.com/watch?v=3x_ZFc1umiQ
+
+**Reading**: https://www.youtube.com/watch?v=Qdcazp_KFxc
+
+
+## Webminars
+
+https://www.britishcouncil.com.cy/exam/ielts/prepare/free-ielts-preparation-webinars
+
+## Online courses-
+
+edx  https://courses.edx.org/courses/course-v1:UQx+IELTSx+1T2020/course/
+
+Future learn by Ielts.org
+
+
+# Test guidelines: 
+
+https://www.ielts.org/-/media/publications/information-for-candidates/ielts-information-for-candidates-english-us.ashx
+
+# Resources:
+
+ http://ieltsliz.com/useful-websites-and-resources-for-ielts/
 
 Books- Cambridge Ielts-15 in June/July'20
 
-Reading sources-
+# Reading sources-
 
 BBC News
 Documentaries
@@ -17,7 +101,7 @@ Scientific American
 NY Times
 Smithsonian
 
-Listening sources-
+# Listening sources-
 
 BBC Radio
 Other radio
@@ -28,7 +112,7 @@ Preparation: https://www.youtube.com/watch?v=2TAhwbB8GKM
 
 Scoring- There is no negative marking in IELTS.
 
- http://ieltsliz.com/ielts-band-scores/
+http://ieltsliz.com/ielts-band-scores/
 
 Format  of Exam-
 
@@ -313,3 +397,32 @@ https://www.ielts.org/usa/ielts-for-test-takers/ielts-practice-test
 
 Cambridge official guide
 IELTS 15 Tests
+
+
+Pauline Cullen videos: 
+
+https://www.youtube.com/watch?v=mIWCmwKUd8M&feature=youtu.be
+
+https://www.youtube.com/watch?v=g6FPlQoEzcs
+
+https://www.youtube.com/watch?v=_OPEPZrwSwI
+
+
+
+################ Daily work and imorivements
+
+Read articles 2-3 good sources about Art, psycology, geography, archealogy, health, environment..... topics like fuels, fossils, technology, health and diseases, brochures, theories, complex ideas, work related  like problems - REading
+
+understand people talking informal and less formal .....on general and acdemic topics- listening
+
+Explaining youir views and ideas on general topics - Speaking (for on your pronunciation, grammar and vocabulary)
+
+Listen to podcast-1
+
+Write task-1 lette ror task-2 essay (once in 2 days)
+
+
+Improve grammer- read wren and martin
+
+
+Understand your weaknesses and work on them
