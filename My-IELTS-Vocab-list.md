@@ -22,3 +22,8 @@ But even partial protection from the immune system will _**curtail **_the amount
 A person’s immunity to a pathogen can wane over the course of months or years**, eventually** dropping below a threshold that leaves them susceptible to disease once again. 
 
 **X occurred and eventually resulted in Y**
+
+6) sheer- complete (used for emphasis)
+
+The **sheer multitude** of molecules at work helps explain why “immunity” is such a slippery concept.
+
