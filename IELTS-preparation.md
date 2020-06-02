@@ -104,20 +104,6 @@ https://www.ielts.org/-/media/publications/information-for-candidates/ielts-info
 
 Books- Cambridge Ielts-15 in June/July'20
 
-# Reading sources-
-
-BBC News
-Documentaries
-New Scientist
-Scientific American
-NY Times
-Smithsonian
-
-# Listening sources-
-
-BBC Radio
-Other radio
-Ted Talk
 
 
 Preparation: https://www.youtube.com/watch?v=2TAhwbB8GKM
@@ -145,6 +131,40 @@ Latest IELTS questions: https://ieltsliz.com/ielts-essay-topics-jan-2020/
 
 
 # Reading
+
+Ielts.org question types and sample questions
+
+### Task type 1 – Multiple choice
+
+### Task type 2 – Identifying information (‘true’, ‘false’ or ‘not given’ )
+https://www.ielts.org/-/media/pdfs/115020_general_training_reading_sample_task_-_identifying_information.ashx?la=en
+
+https://www.ielts.org/-/media/pdfs/pb-sample-test-materials/pb-sample-general-training-reading-tfng-task-and-key.ashx?la=en
+
+### Task type 3 – Identifying writer’s views/claims
+
+### Task type 4 – Matching information
+https://www.ielts.org/-/media/pdfs/116971_general_training_reading_sample_task_-_matching__information.ashx?la=en
+
+### Task type 5 – Matching headings (My weak area)
+https://www.ielts.org/-/media/pdfs/115023_general_training_reading_sample_task_-_matching_headings.ashx?la=en
+
+
+### Task type 6 – Matching features
+https://www.ielts.org/-/media/pdfs/115022_general_training_reading_sample_task_-_matching_features.ashx?la=en
+
+
+Task type 9 –  flow-chart , note, table, Summary completion 
+
+**- ability to understand details and/or the main ideas of a section of the text.**
+
+https://www.ielts.org/-/media/pdfs/115019_general_training_reading_sample_task_-_flow-chart_completion.ashx?la=en
+
+**For summary or note question - be aware of the type of word(s) that will fit into a given gap (for example, whether a noun is needed, or a verb, etc.).**
+
+https://www.ielts.org/-/media/pdfs/pb-sample-test-materials/pb-sample-general-training-reading-note-completion-task-and-key.ashx?la=en
+
+
 
 https://ieltsliz.com/ielts-reading-question-types/
 
