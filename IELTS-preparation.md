@@ -1,7 +1,19 @@
+IELTS 3 months plan- Exam date in August
+
 Liz- https://www.youtube.com/channel/UCKPpfQUSfHhesyjbskDKSEg
 
 https://www.ielts.org/about-the-test/test-format
 
+
+# Steps
+
+1) Solve and understand question types from ielts official and BC sample questions.
+2) Start official guide vol 1 and 2 from ielts.org / Keep working on vocab(from reading/listening passage/artciles online) and grammar(wren and martin/Manhattan book)
+3) Start OG / Attend webminars/edx course
+4) Ielts.org site practice test
+5) BC/IDP site practice test
+6) Road to IELTS test
+7) Ielts 1,2,3,4,5,6,7,8,....15 tests (Buy 15 from India)
 
 # Official Resources
 
@@ -79,7 +91,7 @@ https://www.britishcouncil.com.cy/exam/ielts/prepare/free-ielts-preparation-webi
 
 edx  https://courses.edx.org/courses/course-v1:UQx+IELTSx+1T2020/course/
 
-Future learn by Ielts.org
+Future learn by BC/Ielts.org
 
 
 # Test guidelines: 
