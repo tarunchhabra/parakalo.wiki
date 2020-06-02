@@ -409,20 +409,110 @@ https://www.youtube.com/watch?v=_OPEPZrwSwI
 
 
 
-################ Daily work and imorivements
+# Daily Improvement Plan
 
-Read articles 2-3 good sources about Art, psycology, geography, archealogy, health, environment..... topics like fuels, fossils, technology, health and diseases, brochures, theories, complex ideas, work related  like problems - REading
+## Reading
 
-understand people talking informal and less formal .....on general and acdemic topics- listening
+**Action:Read articles 2-3 good sources about Art, History, Natural history, psycology, geography, archealogy, health, Diseases (covid), environment, sports, society problems (racism), values, feminist and peace movements, revolutions, economics..... topics like fuels, fossils, technology, health and diseases, brochures, theories, complex ideas, work related  like problems **
 
-Explaining youir views and ideas on general topics - Speaking (for on your pronunciation, grammar and vocabulary)
+**Sources: Australian, British, American newspapers**
 
-Listen to podcast-1
+How and What to read- https://www.manhattanprep.com/gmat/blog/how-to-improve-your-reading-skills-for-reading-comprehension/
 
-Write task-1 lette ror task-2 essay (once in 2 days)
+https://www.smithsonianmag.com/
+
+https://www.si.edu/
+
+https://naturalhistory.si.edu/
+
+https://www.nytimes.com/
+
+https://www.scientificamerican.com/
+
+https://www.theatlantic.com/world/
+
+https://www.bloomberg.com/businessweek
+
+https://www.sciencedaily.com/
+
+https://phys.org/
+
+https://mag.uchicago.edu/
+
+https://www.harvardmagazine.com/
+
+https://www.pri.org/globalpost
+
+https://fee.org/the-freeman
+
+https://www.sciencenews.org/
+
+https://bized.aacsb.edu/
+
+https://www.theguardian.com/uk/commentisfree
+
+https://www.sciencedirect.com/
+
+https://www.nationalgeographic.com/
+
+https://www.psychologytoday.com/us
+
+https://www.economist.com/
 
 
-Improve grammer- read wren and martin
+
+## Listening
+
+**Action: Listen to podcast-1**
+
+https://podcasts.google.com/
+
+understand people talking informal and less formal .....on general and acdemic topics
+
+## Speaking (focus on your pronunciation, grammar and vocabulary)
+
+Explaining your views and ideas on general topics 
 
 
-Understand your weaknesses and work on them
+## Writing
+
+a) Writing a formal and Informal letter 
+b) Discuss an issue and explain your views and ideas in clear, formatted and structured way
+
+**Action: Write task-1 letter or task-2 essay (once in 2 days)**
+
+
+
+
+### How to Read articles
+
+
+Skip the first paragraph or two (possibly several) and dive in somewhere in the middle. 
+
+Read approximately three to five paragraphs (depending upon the length: you want about 200 to 400 words), and give yourself a time limit. Give yourself 2 minutes for a shorter length and 3 minutes for a longer one.
+
+Don’t expect to get 100% comprehension from the three to five paragraphs you read initially; after all, you aren’t actually reading the full text. 
+
+Don’t give yourself extra time; stop when that buzzer buzzes. Part of your task is to become comfortable with reading quickly and actually not fully comprehending what you just read.
+
+
+Then, try to articulate:
+
+**the main point of each individual paragraph**
+
+**the main idea of the entire article **(or at least of this section of the article) without having to go back to the introductory paragraph; don’t expect to get it exactly right, since you aren’t actually reading the entire article
+content language (facts, historical information, processes, categories) and judgment language (opinions, hypotheses, comparisons)
+
+**any changes in direction in the text that you read**: **however language, two differing points of view, etc.**
+
+**Then, go read more and gauge your accuracy. Read a couple of additional paragraphs**. 
+
+Does that change your answers to the above? How? Why? Read a bit more and do the same. Finally, read the entire article.
+
+When you start to feel more comfortable with this type of reading, add another layer of complexity: 
+
+what might they ask you about the details of the article? 
+
+What can you infer? (That is, what is not stated but must be true based upon information given in the article?) 
+
+Do you understand the detail well enough that you could summarize it for someone else, possibly using easier language?
