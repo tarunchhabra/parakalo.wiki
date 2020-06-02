@@ -13,4 +13,11 @@ But this is not always true so don't follow it blindly. Example
 
 B cells in particular** play a starring role **in this scenario, **pumping out **neutralizing antibodies that can sequester **and disable** a pathogen before it even has the chance to enter a host cell.
 
+
+2) , followed by which (,which)
+
+The widespread deployment of accurate **antibody tests, which** can track both where the virus has been and how people are faring after having it, may help answer that question. 
+
+Rule: That/Which/It/Who/Whose- refer to the subject coming immediately before them.
+
 Here ing form is used to explain first statement before the comma.
