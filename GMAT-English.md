@@ -1,0 +1,16 @@
+1) Cause and effect When first action leads to second action 
+
+First action followed by second action in ing form
+
+In some cases, a bug might infect a person a second time but** struggle to replicate in the body****, causing** only mild symptoms (or none at all) before it’s purged once more.
+
+
+Still, even **a temporary rendezvous between human and microbe can create a conduit** for transmission, **allowing the pathogen to hop into** another susceptible individual.
+
+
+
+But this is not always true so don't follow it blindly. Example
+
+B cells in particular** play a starring role **in this scenario, **pumping out **neutralizing antibodies that can sequester **and disable** a pathogen before it even has the chance to enter a host cell.
+
+Here ing form is used to explain first statement before the comma.
