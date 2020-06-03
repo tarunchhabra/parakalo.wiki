@@ -21,3 +21,8 @@ The widespread deployment of accurate **antibody tests, which** can track both w
 Rule: That/Which/It/Who/Whose- refer to the subject coming immediately before them.
 
 Here ing form is used to explain first statement before the comma.
+
+
+Exception: The Government has forecast **_the HomeBuilder program could cost up to 88 million_****, which** would translate to about 27,500 people or couples successfully applying for the grants.
+
+Here, the program will cause...affect after which
