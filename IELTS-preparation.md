@@ -4,6 +4,10 @@ Liz- https://www.youtube.com/channel/UCKPpfQUSfHhesyjbskDKSEg
 
 https://www.ielts.org/about-the-test/test-format
 
+Read- IELTS pdf common English errors.
+
+https://www.cambridge.org/elt/blog/wp-content/uploads/2020/03/in-Use-common-error-cards.pdf?utm_source=wobl&utm_medium=blog&utm_content=woblcontent&utm_campaign=content%20&utm_class=download
+
 
 # Steps
 
@@ -43,6 +47,23 @@ Vocab
 https://www.cambridge.org/is/cambridgeenglish/catalog/cambridge-english-exams-ielts/cambridge-vocabulary-ielts
 
 
+# Cambridge official books
+
+## Vocab
+
+https://sachtienganhhn.net/pdf-embed/cambridge-vocabulary-for-ielts-with-answers.html
+
+Then read soft copy of Vocab advanced
+
+## Grammar
+
+https://sachtienganhhn.net/pdf-embed/cambridge-grammar-for-ielts-with-answers.html
+
+
+
+
+
+
 
 # Tests
 
@@ -59,6 +80,9 @@ https://www.cambridge.org/gb/cambridgeenglish/catalog/cambridge-english-exams-ie
 https://www.cambridge.org/gb/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts-15
 
 
+## CAMBRIDGE ENGLISH IELTS TRAINER Book + Audio
+
+https://sachtienganhhn.net/pdf-embed/cambridge-english-ielts-trainer.html
 
 ## Unofficial test -
 
@@ -92,6 +116,25 @@ https://www.britishcouncil.com.cy/exam/ielts/prepare/free-ielts-preparation-webi
 edx  https://courses.edx.org/courses/course-v1:UQx+IELTSx+1T2020/course/
 
 Future learn by BC/Ielts.org
+
+Course offline- Mindset for Ielts foundation, 1,2,3 books + audio
+
+
+https://sachtienganhhn.net/pdf-embed/cambridge-english-mindset-for-ielts-foundation-students-book.html
+
+https://sachtienganhhn.net/audio-stream/cambridge-english-mindset-for-ielts-foundation-audio-cd.html
+
+https://sachtienganhhn.net/pdf-embed/cambridge-english-mindset-for-ielts-1-students-book.html
+
+https://sachtienganhhn.net/audio-stream/cambridge-english-mindset-for-ielts-1-audio-cd.html
+
+https://sachtienganhhn.net/pdf-embed/cambridge-english-mindset-for-ielts-2-students-book.html
+
+https://sachtienganhhn.net/audio-stream/cambridge-english-mindset-for-ielts-2-audio-cd.html
+
+https://sachtienganhhn.net/pdf-embed/cambridge-english-mindset-for-ielts-3-students-book.html
+
+https://sachtienganhhn.net/audio-stream/cambridge-english-mindset-for-ielts-3-audio-cd.html
 
 
 # Test guidelines: 
