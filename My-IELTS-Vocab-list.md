@@ -27,3 +27,16 @@ A person’s immunity to a pathogen can wane over the course of months or years*
 
 The **sheer multitude** of molecules at work helps explain why “immunity” is such a slippery concept.
 
+7) discern - to be able to see, recognize, understand, or decide something
+
+
+8) instigate - bring about or initiate (an action or event).
+
+Communication is about creating an experience and _**instigating **_a reaction.
+
+9) wily - (of a person) intelligent, having a very good understanding of situations, possibilities, and people, and often willing to use tricks to achieve an aim
+
+
+Of course, **teachers are wily creatures**, always monitoring, and so you will certainly
+
+_**It takes **_a wily philosopher to avoid this trap.
