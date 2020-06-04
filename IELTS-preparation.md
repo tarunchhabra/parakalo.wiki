@@ -12,12 +12,14 @@ https://www.cambridge.org/elt/blog/wp-content/uploads/2020/03/in-Use-common-erro
 # Steps
 
 1) Solve and understand question types from ielts official and BC sample questions.
-2) Start official guide vol 1 and 2 from ielts.org / Keep working on vocab(from reading/listening passage/artciles online) and grammar(wren and martin/Manhattan book)
+2) Start official guide vol 1 and 2 from ielts.org / Keep working on vocab(from reading/listening passage/artciles online) and grammar(wren and martin/Manhattan book).
+Start books Mindset for IELTS foundation 1,2,3
 3) Start OG / Attend webminars/edx course
 4) Ielts.org site practice test
 5) BC/IDP site practice test
 6) Road to IELTS test
 7) Ielts 1,2,3,4,5,6,7,8,....15 tests (Buy 15 from India)
+8) Ielts trainer tests 6
 
 # Official Resources
 
