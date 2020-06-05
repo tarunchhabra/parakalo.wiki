@@ -353,6 +353,8 @@ Tips, sample topics  and Real topics- http://ieltsliz.com/ielts-speaking-free-le
 
 # Listening 
 
+**-> Read through the questions carefully before you listen so that you know how many words are expected for a question**
+
 **Listen each and every word very carefully.**
  
 **You will hear the word(s) you need to use in the recording. You will not need to change the form of the word(s) you hear.**
