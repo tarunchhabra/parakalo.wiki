@@ -40,3 +40,9 @@ Communication is about creating an experience and _**instigating **_a reaction.
 Of course, **teachers are wily creatures**, always monitoring, and so you will certainly
 
 _**It takes **_a wily philosopher to avoid this trap.
+
+10) reminisce - to talk or write about past experiences that you remember with pleasure
+
+My grandfather used to **reminisce **about his years in the navy.
+
+It always reminisce me of our childhood holidays.
