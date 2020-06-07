@@ -12,5 +12,9 @@ P2P as it’s called Synchronous Communication, we know that one app will direct
 Pub-Sub as it’s called asynchronous communication, we know that it’s does not required immediate response from the server, and the message that sent will be placed to a message queue (or known as Event Queue in Enterprise Messaging System).
 
 
-2) Distributed transactions 
+## 2) Distributed transactions 
 
+
+3) Complex Observability
+
+Distributed tracing tool- Zipkin (open source), HoneyComb, Jaeger(used by UBER)
