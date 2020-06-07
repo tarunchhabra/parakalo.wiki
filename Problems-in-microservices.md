@@ -18,3 +18,4 @@ Pub-Sub as it’s called asynchronous communication, we know that it’s does no
 3) Complex Observability
 
 Distributed tracing tool- Zipkin (open source), HoneyComb, Jaeger(used by UBER)
+- Use correlationID to track the flow among multiple services.
