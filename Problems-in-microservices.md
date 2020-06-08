@@ -63,3 +63,5 @@ Using K8S, service mesh and side car patterns
 8) Grpc and microservices
 
 9) GraphQL and microservices
+
+10) E2E testing in microservices
