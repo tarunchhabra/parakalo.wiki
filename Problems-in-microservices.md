@@ -51,3 +51,7 @@ Using K8S, service mesh and side car patterns
 2) Aggregate vs Aggregation patterns
 
 3) API composition vs BFF?
+
+4) Micro frontends
+
+5) Caching in microservices and Data services
