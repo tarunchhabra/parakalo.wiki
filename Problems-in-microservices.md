@@ -54,6 +54,8 @@ Using K8S, service mesh and side car patterns
 
 4) Micro frontends
 
-5) Caching in microservices and Data services
+5) Caching in microservices and Data services..when do we need data services?
 
 6) Abstraction between decomposition of microservices - i.e. how to do decompose the services such that if we want to remove any service then there is no/minimal impact to clients? This question is basically about how to do information hiding
+
+7) Event storming vs Event sourcing
