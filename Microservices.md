@@ -37,3 +37,11 @@ Can you return values from cache instead?
 Can you return a default value?
 
 https://dzone.com/articles/making-your-microservices-resilient-and-fault-tole-1
+
+
+########################## Tools used in microservices
+
+Deployment: Istio, docker, k8s - building microservices
+Caching: 
+Logging
+Tracing
