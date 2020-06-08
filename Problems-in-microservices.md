@@ -47,3 +47,7 @@ Using K8S, service mesh and side car patterns
 
 
 1) How to handle the common code to be used by multiple services in microservices?
+
+2) Aggregate vs Aggregation patterns
+
+3) API composition vs BFF?
