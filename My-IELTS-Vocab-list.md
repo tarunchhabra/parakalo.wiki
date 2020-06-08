@@ -46,3 +46,24 @@ _**It takes **_a wily philosopher to avoid this trap.
 My grandfather used to **reminisce **about his years in the navy.
 
 It always reminisce me of our childhood holidays.
+
+
+11) close-knit - helping and supporting
+
+12) teething- If a baby or small child is teething, their first teeth are growing, usually causing pain
+
+My sister was up most of the night with her baby who's teething.
+
+The baby is crying because he is **teething**.
+
+13) briskly -in a quick, energetic way
+
+She walked **briskly **into town
+
+14) writhe- to make large twisting movements with the body
+
+The pain was so bad she was writhing in agony.
+
+15) Profound- very greate
+
+A profound idea.
