@@ -12,10 +12,38 @@ P2P as it’s called Synchronous Communication, we know that one app will direct
 Pub-Sub as it’s called asynchronous communication, we know that it’s does not required immediate response from the server, and the message that sent will be placed to a message queue (or known as Event Queue in Enterprise Messaging System).
 
 
-## 2) Distributed transactions 
+-Using messaging and event driven architecture majorly
+- OR use gRPC with protocol buffers such as Atom
+- Use GraphQL
+
+# 2) Distributed transactions 
+
+- No 2pc commit
+- Saga pattern
+
+# 3) Complex Observability
+
+**Distributed tracing tool**- Zipkin (open source), HoneyComb, Jaeger(used by UBER) Use correlationID to track the flow among multiple services.
+**Log Aggregation**- ELK stack
+
+# 4) Implementing cross cutting concerns using Microservice chassis and Service Mesh
+
+- External config pattern
+- 
+
+# 5) Deployment
+Using K8S, service mesh and side car patterns
+
+# 4) Testing- complex E2E testing
 
 
-3) Complex Observability
+# 5) Complex Reporting and DWH issues
 
-Distributed tracing tool- Zipkin (open source), HoneyComb, Jaeger(used by UBER)
-- Use correlationID to track the flow among multiple services.
+# 6) Developing business logic using Event souring
+
+
+
+########################## My doubts about microservices
+
+
+1) How to handle the common code to be used by multiple services in microservices?
