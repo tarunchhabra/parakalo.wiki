@@ -72,10 +72,14 @@ A profound idea.
 
 Studies show a connection between aerobic exercise and _**cognitive **_ability.
 
-17) instinct- the way people react or behave
+17) **instinct**- the way people react or behave
 
 Her first _**instinct **_was to run.
 
 Not everyone has the right **instincts**
 
 I have a very strong maternal  instincts.
+
+18) endure - to suffer something difficult, unpleasant, or painful
+
+We had to _**endure **_a nine-hour delay at the airport.
