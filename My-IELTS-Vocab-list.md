@@ -67,3 +67,15 @@ The pain was so bad she was writhing in agony.
 15) Profound- very greate
 
 A profound idea.
+
+16) cognitive- related to processes of thinking and reasoning
+
+Studies show a connection between aerobic exercise and _**cognitive **_ability.
+
+17) instinct- the way people react or behave
+
+Her first _**instinct **_was to run.
+
+Not everyone has the right **instincts**
+
+I have a very strong maternal  instincts.
