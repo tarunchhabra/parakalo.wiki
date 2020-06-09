@@ -65,3 +65,6 @@ Using K8S, service mesh and side car patterns
 9) GraphQL and microservices
 
 10) E2E testing in microservices
+
+11) Data access and sharing (option-3 in memory replicated cache and option-4 data domain(shared tables)) option-5 data pump
+
