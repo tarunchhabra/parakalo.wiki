@@ -83,3 +83,13 @@ I have a very strong maternal  instincts.
 18) endure - to suffer something difficult, unpleasant, or painful
 
 We had to _**endure **_a nine-hour delay at the airport.
+
+19) all walks of life (idiom)- When people talk about walk(s) of life, they are referring to different types of jobs and different levels of society.
+
+In my job as a nurse, I get to meet people from **all walks of life.**
+
+20) make a living
+
+21) WAY OF LIFE- the way in which you live your life
+
+For me, being vegetarian is not just about diet, it has become a way of LIFE
