@@ -123,3 +123,9 @@ wrong: I have learned a lot with this course
 synonym: thesis
 
 These _**dissertations **_were produced by graduate students who worked for many years in the city and who have collectively rewritten the history of the city.
+
+27) **lingual**- Related to the tongue
+
+**linguist**- A person skilled in language 
+
+Ex: My daughter is a _**linguist**_, she speaks six different languages
