@@ -93,3 +93,33 @@ In my job as a nurse, I get to meet people from **all walks of life.**
 21) WAY OF LIFE- the way in which you live your life
 
 For me, being vegetarian is not just about diet, it has become a way of LIFE
+
+22) know vs findout
+
+know= already have the info
+
+find out = get the info
+
+
+23) Study = learn about a subject through books or a course
+
+we don't use any preposition with study
+
+wrong: study about law
+
+24) learn: get new knowledge or skill
+
+I am learning English.
+
+preposition: learn about, learn from learn to
+
+wrong: I have learned a lot with this course
+
+
+25) Marxism : a social, political, and economic theory based on the ideas of Karl Marx, who imagined a society where the methods of production would be owned and controlled by all its members
+
+26) dissertation: a long piece of writing on a particular subject, esp. one that is done for a Ph.D.
+
+synonym: thesis
+
+These _**dissertations **_were produced by graduate students who worked for many years in the city and who have collectively rewritten the history of the city.
