@@ -52,6 +52,8 @@ Using K8S, service mesh and side car patterns
 
 3) API composition vs BFF?
 
+Aggregation pattern VS API composition 
+
 4) Micro frontends
 
 5) Caching in microservices and Data services..when do we need data services? Ask Sam as well as Mark
