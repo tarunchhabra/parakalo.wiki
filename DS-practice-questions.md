@@ -47,9 +47,21 @@ MA- find the length of result array by finding sum of values at even index of ar
 MA- Loop over both arrays simultaneously and for every value I in index array Insert the value at I in nums array to result array. Check if the index array value is < current value of i that means we are reinserting at already reinserted place in result array.
 
 
-8) Duplicate Zeros - LeetCode
+### 8) Duplicate Zeros - LeetCode
 
 -- Solved but Understand again.
+
+### 9) Merge 2 sorted arrays- Educative/Leetcode
+
+
+MA- BF using 2 nested loops
+
+EA- BF and 2 Pointer approach
+
+LL- 
+
+
+
 
 
 --------------- continues...
@@ -90,14 +102,6 @@ https://leetcode.com/articles/squares-of-a-sorted-array/
 
 
 
-### 2) Merge 2 sorted arrays- Educative
-
-
-MA- BF using 2 nested loops
-
-EA- BF and 2 Pointer approach
-
-LL- Need to understand 2 pointer approach...not understood yet.
 
 
 ### 3) Shuffle the Array- LeetCode
