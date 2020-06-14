@@ -50,7 +50,7 @@ LCA-  A better way to solve this is by first sorting the array and then use 2 Po
 
 MA- find the length of result array by finding sume of values at even index of array. Then loop over array from 0 to n with i=i+2 finding the frequency of each element and then nested loop from 0 to <freq to insert element in result array.
 
-8) Create Target Array in the Given Order - LeetCode
+### 8) Create Target Array in the Given Order - LeetCode
 
 MA- Loop over both arrays simultaneously and for every value I in index array Insert the value at I in nums array to result array. Check if the index array value is < current value of i that means we are reinserting at already reinserted place in result array.
 
