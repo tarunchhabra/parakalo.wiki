@@ -64,7 +64,7 @@ Aggregation pattern VS API composition
 
 7) Event storming vs Event sourcing
 
-8) Grpc and microservices
+8) Grpc and microservices- 10x performance
 
 9) GraphQL and microservices
 
@@ -72,3 +72,4 @@ Aggregation pattern VS API composition
 
 11) Data access and sharing (option-3 in memory replicated cache and option-4 data domain(shared tables)) option-5 data pump
 
+12) wiretap pattern ?
