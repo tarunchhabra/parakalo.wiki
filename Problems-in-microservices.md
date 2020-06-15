@@ -41,7 +41,9 @@ Using K8S, service mesh and side car patterns
 
 # 6) Developing business logic using Event souring
 
+7) How to handle the common code to be used by multiple services in microservices?
 
+shared library vs shared service?
 
 ########################## My doubts about microservices
 
