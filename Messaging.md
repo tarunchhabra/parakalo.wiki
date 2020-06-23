@@ -108,6 +108,9 @@ Kafka now has transactions support like RabbitMQ. Both of them are reliable/pers
 https://microservices.io/patterns/communication-style/messaging.html
 https://www.rabbitmq.com/queues.html
 
+## Messaging
+https://www.developertoarchitect.com/lessons/lesson22.html
+
 ## Request-Reply Messaging communication
 https://www.developertoarchitect.com/lessons/lesson1.html
 
