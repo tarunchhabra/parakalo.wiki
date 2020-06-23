@@ -122,3 +122,6 @@ https://www.developertoarchitect.com/lessons/lesson70.html
 
 ## Kafka vs RabbitMQ
 https://www.developertoarchitect.com/lessons/lesson2.html
+
+## Kafka
+https://kafka.apache.org/protocol.html#:~:text=Kafka%20uses%20a%20binary%20protocol,of%20the%20following%20primitive%20types.
