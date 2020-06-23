@@ -73,3 +73,5 @@ Aggregation pattern VS API composition
 11) Data access and sharing (option-3 in memory replicated cache and option-4 data domain(shared tables)) option-5 data pump
 
 12) wiretap pattern ?
+
+13) how to implement transactional log tail pattern? is it worth or the use case?
