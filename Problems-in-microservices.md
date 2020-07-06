@@ -75,3 +75,5 @@ Aggregation pattern VS API composition
 12) wiretap pattern ?
 
 13) how to implement transactional log tail pattern? is it worth or the use case?
+
+14) Alternatives of CQRS ?
