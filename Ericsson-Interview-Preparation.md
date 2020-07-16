@@ -17,3 +17,8 @@ Ericsson product names
 Amdocs Product info
 Application sever- Weblogic, Websphere, Glassfish, Jboss, Wildfly(undertsnad basic)
 Spring- revise core boot JPA
+
+
+
+Focus on Java- basic, collections, concurrency
+Java EE- EJB, CDI
