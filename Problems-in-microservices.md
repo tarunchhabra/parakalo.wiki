@@ -77,3 +77,8 @@ Aggregation pattern VS API composition
 13) how to implement transactional log tail pattern? is it worth or the use case?
 
 14) Alternatives of CQRS ?
+
+15) how to implement circuit breaker - using Istio or Hystrix/Resilince4j/Failsafe/jrugged etc ?
+
+
+https://github.com/Comcast/jrugged
