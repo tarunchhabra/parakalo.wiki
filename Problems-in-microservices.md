@@ -80,5 +80,7 @@ Aggregation pattern VS API composition
 
 15) how to implement circuit breaker - using Istio or Hystrix/Resilince4j/Failsafe/jrugged etc ?
 
+16) Aggreagtor pattern vs BFF pattern
+
 
 https://github.com/Comcast/jrugged
