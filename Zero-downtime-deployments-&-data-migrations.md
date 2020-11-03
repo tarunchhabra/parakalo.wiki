@@ -3,6 +3,8 @@ by which you release a new version of your software to your users
 without disrupting their current activities—or at least minimizing
 the extent of potential disruptions.
 
+https://www.exoscale.com/syslog/kubernetes-zero-downtime-deployment/
+
 In a deployment pipeline, zero downtime is the feature that will
 enable you to eliminate the maintenance window. Instead of having
 a strict timeframe with in which you can deploy your releases, you
@@ -82,7 +84,7 @@ Instead of just issuing a single statement to achieve a single column
 rename, we’ll need to get used to breaking these big changes into
 multiple smaller changes.
 
-
+To achieve our goal _**the trick is to split the schema update into a series of small side-by-side compatible schema updates**_. Additionally, the application needs to be updated in increments, such that a new app version is able to cope with the current schema update and the next one.
 
 
 You
