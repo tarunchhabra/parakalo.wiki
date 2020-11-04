@@ -108,6 +108,20 @@ Kafka now has transactions support like RabbitMQ. Both of them are reliable/pers
 https://microservices.io/patterns/communication-style/messaging.html
 https://www.rabbitmq.com/queues.html
 
+## JMS vs RabbitMQ/Kafka
+
+a) Message delivery failures
+Apache Kafka : client is responsible for replaying failed messages
+Traditional message brokers : broker is responsible for re-delivery of message
+
+b) Scalability
+Apache Kafka : horizontally scalable by adding more partitions
+Traditional message brokers : not possible to scale horizontally
+c)Design
+Apache Kafka : client-centric
+Traditional message brokers : broker-centric
+https://manasvigupta.github.io/apache-kafka-vs-traditional-message-brokers/
+
 ## Messaging
 https://www.developertoarchitect.com/lessons/lesson22.html
 
