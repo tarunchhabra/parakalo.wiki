@@ -1,3 +1,10 @@
+## System Design
+
+https://blog.tryexponent.com/what-is-system-design-in-technical-program-management/
+
+## CAP theorem
+
+https://blog.tryexponent.com/cap-theorem/
 
 ## load-balancing
 
