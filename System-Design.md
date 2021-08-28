@@ -1,16 +1,62 @@
 ## System Design
 
+
+
 https://blog.tryexponent.com/what-is-system-design-in-technical-program-management/
+
+
+## Distributed Systems - Redis, Cassandra, MongoDB, Kafka
+
+https://www.baeldung.com/cs/distributed-systems-guide
+
+## System design main concepts
+
+
+https://www.freecodecamp.org/news/systems-design-for-interviews/
+
 
 ## CAP theorem
 
 https://blog.tryexponent.com/cap-theorem/
+
+https://www.ibm.com/cloud/learn/cap-theorem
 
 ## load-balancing
 
 
 https://avinetworks.com/what-is-load-balancing/#:~:text=Load%20balancers%20conduct%20continuous%20health,to%20cope%20with%20increased%20demand.
 
+
+
 https://charlieinden.github.io/System-Design/2018-06-09_System-Design--Chapter-3--Load-Balancing-e1c89148e37.html
 
 https://www.nginx.com/resources/glossary/load-balancing/
+
+
+## Databases
+
+https://blog.tryexponent.com/sql-vs-nosql/
+
+https://www.youtube.com/watch?v=cODCpXtPHbQ&list=PLhgw50vUymycJPN6ZbGTpVKAJ0cL4OEH3&index=2
+
+https://igotanoffer.com/blogs/tech/databases-system-design-interview
+
+### Sharding
+
+https://igotanoffer.com/blogs/tech/sharding-system-design-interview
+
+https://blog.tryexponent.com/what-is-system-design-in-technical-program-management/
+
+https://www.freecodecamp.org/news/systems-design-for-interviews/#section-8-databases
+
+https://www.youtube.com/watch?v=5faMjKuB9bc&list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX&index=8
+
+
+### Consistent Hashing
+
+https://www.freecodecamp.org/news/systems-design-for-interviews/#section-7-consistent-hashing
+
+https://learning.oreilly.com/videos/distributed-systems-in/9781491924914/9781491924914-video215269/
+
+https://www.youtube.com/watch?v=zaRkONvyGr8&list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX&index=5
+https://www.freecodecamp.org/news/systems-design-for-interviews/#section-7-consistent-hashing
