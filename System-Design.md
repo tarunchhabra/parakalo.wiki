@@ -59,4 +59,15 @@ https://www.freecodecamp.org/news/systems-design-for-interviews/#section-7-consi
 https://learning.oreilly.com/videos/distributed-systems-in/9781491924914/9781491924914-video215269/
 
 https://www.youtube.com/watch?v=zaRkONvyGr8&list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX&index=5
-https://www.freecodecamp.org/news/systems-design-for-interviews/#section-7-consistent-hashing
+
+
+### Caching
+
+basic - https://hazelcast.com/glossary/memory-caching/
+
+IMDG - https://hazelcast.com/glossary/in-memory-data-grid/
+
+Caching Patterns- https://hazelcast.com/blog/a-hitchhikers-guide-to-caching-patterns/
+
+Cache eviction strategies - Read PDF
+
