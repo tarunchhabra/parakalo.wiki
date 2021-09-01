@@ -67,6 +67,8 @@ basic - https://hazelcast.com/glossary/memory-caching/
 
 IMDG - https://hazelcast.com/glossary/in-memory-data-grid/
 
+https://reflectoring.io/spring-boot-hazelcast/
+
 Caching Patterns- https://hazelcast.com/blog/a-hitchhikers-guide-to-caching-patterns/
 
 Cache eviction strategies - Read PDF
