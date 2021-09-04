@@ -5,7 +5,9 @@
 https://blog.tryexponent.com/what-is-system-design-in-technical-program-management/
 
 
-Protocols - IP, TCP, UDP, HTTP/HTTPS 1,2,3, SSL/TLS, gRPC
+## Internet basics - DNS, URL, User/Mobile request to Internet
+
+## Protocols - IP, TCP, UDP, HTTP/HTTPS 1,2,3, SSL/TLS, gRPC
 
 
 ## Distributed Systems - Redis, Cassandra, MongoDB, Kafka
