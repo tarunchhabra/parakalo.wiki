@@ -7,6 +7,8 @@ https://blog.tryexponent.com/what-is-system-design-in-technical-program-manageme
 
 ## Internet basics - Web Hosting, DNS, URL, User/Mobile request to Internet
 
+DNS - https://aws.amazon.com/route53/what-is-dns/
+
 ## Protocols - IP, TCP, UDP, HTTP/HTTPS 1,2,3, SSL/TLS, gRPC
 
 
