@@ -5,6 +5,9 @@
 https://blog.tryexponent.com/what-is-system-design-in-technical-program-management/
 
 
+Protocols - IP, TCP, UDP, HTTP/HTTPS 1,2,3, SSL/TLS, gRPC
+
+
 ## Distributed Systems - Redis, Cassandra, MongoDB, Kafka
 
 https://www.baeldung.com/cs/distributed-systems-guide
@@ -65,11 +68,13 @@ https://www.youtube.com/watch?v=zaRkONvyGr8&list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPy
 
 basic - https://hazelcast.com/glossary/memory-caching/
 
+https://aws.amazon.com/caching/
+
 IMDG - https://hazelcast.com/glossary/in-memory-data-grid/
 
 https://reflectoring.io/spring-boot-hazelcast/
 
 Caching Patterns- https://hazelcast.com/blog/a-hitchhikers-guide-to-caching-patterns/
 
-Cache eviction strategies - Read PDF
+Cache eviction strategies - Read Hazelcast PDF
 
