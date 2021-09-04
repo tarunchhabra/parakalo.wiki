@@ -80,3 +80,7 @@ Caching Patterns- https://hazelcast.com/blog/a-hitchhikers-guide-to-caching-patt
 
 Cache eviction strategies - Read Hazelcast PDF
 
+
+### Security - SAML, OpenId, OAuth2.0
+
+https://aws.amazon.com/identity/saml/
