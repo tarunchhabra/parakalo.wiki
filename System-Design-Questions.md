@@ -17,7 +17,7 @@ https://www.youtube.com/watch?v=8K2_BJpVSjQ
 
 
 
-Netflix, Amazon Prime
+### ### Netflix, Amazon Prime, Youtube - Streaming Data
 
 
 
@@ -28,3 +28,42 @@ Netflix, Amazon Prime
 https://www.youtube.com/watch?v=raOFSRlKfKw
 
 https://www.youtube.com/watch?v=2xrm19ugDls
+
+
+## Location based applications
+
+### Yelp, TripAdvisor
+
+https://www.youtube.com/watch?v=TCP5iPy8xqo
+
+
+
+
+### Food Delivery App
+
+https://www.youtube.com/watch?v=OcUKFIjhKu0
+
+### Google Maps
+
+https://www.youtube.com/watch?v=jk3yvVfNvds
+
+https://www.codekarle.com/system-design/Google_Maps-system-design.html
+
+https://www.youtube.com/watch?v=CXdaPETE7iE
+
+
+Ola/Uber/Lyft
+
+https://www.youtube.com/watch?v=Tp8kpMe-ZKw
+
+https://www.youtube.com/watch?v=J3DY3Te3A_A
+
+https://www.youtube.com/watch?v=umWABit-wbk
+
+
+
+## Using Tree/Trie Data structure 
+
+### Google Autosuggestion
+
+https://www.youtube.com/watch?v=xrYTjaK5QVM
