@@ -1,4 +1,6 @@
 
+https://aws.amazon.com/big-data/what-is-spark/
+
 Also on udemy:
 https://learning.oreilly.com/videos/apache-spark-with/9781788994330/
 
