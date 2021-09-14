@@ -86,3 +86,8 @@ Cache eviction strategies - Read Hazelcast PDF
 ### Security - SAML, OpenId, OAuth2.0
 
 https://aws.amazon.com/identity/saml/
+
+
+### Big Data Processing
+
+https://aws.amazon.com/big-data/what-is-spark/
