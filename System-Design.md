@@ -11,6 +11,10 @@ DNS - https://aws.amazon.com/route53/what-is-dns/
 
 ## Protocols - IP, TCP, UDP, HTTP/HTTPS 1,2,3, SSL/TLS, gRPC
 
+https://www.youtube.com/watch?v=ldqG7Qvo3Lg
+
+https://www.geeksforgeeks.org/differences-between-tcp-and-udp/
+
 
 ## How does the INTERNET work?
 
