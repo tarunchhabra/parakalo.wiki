@@ -12,6 +12,10 @@ DNS - https://aws.amazon.com/route53/what-is-dns/
 ## Protocols - IP, TCP, UDP, HTTP/HTTPS 1,2,3, SSL/TLS, gRPC
 
 
+## How does the INTERNET work?
+
+https://www.youtube.com/watch?v=Kb6qPHAxURU
+
 ## Distributed Systems - Redis, Cassandra, MongoDB, Kafka
 
 https://www.baeldung.com/cs/distributed-systems-guide
