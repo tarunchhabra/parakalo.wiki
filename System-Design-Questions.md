@@ -30,9 +30,7 @@ https://www.youtube.com/watch?v=8K2_BJpVSjQ
 
 https://www.youtube.com/watch?v=lYoSd2WCJTo&t=907s
 
-**Video Processing**
-
-https://www.youtube.com/watch?v=x9Hrn0oNmJM
+**Video Processing** -  https://www.youtube.com/watch?v=x9Hrn0oNmJM
 
 
 https://www.codekarle.com/images/Netflix.png
