@@ -28,7 +28,22 @@ https://www.youtube.com/watch?v=8K2_BJpVSjQ
 
 ### Netflix, Amazon Prime, Youtube - Streaming Data
 
+https://www.youtube.com/watch?v=lYoSd2WCJTo&t=907s
 
+**Video Processing**
+
+https://www.youtube.com/watch?v=x9Hrn0oNmJM
+
+
+https://www.codekarle.com/images/Netflix.png
+
+https://www.youtube.com/watch?v=0myM0k1mjZw
+
+https://www.youtube.com/watch?v=psQzyFfsUGU
+
+https://www.youtube.com/watch?v=hvEDt_XGIWk
+
+https://www.youtube.com/watch?v=HV9ffEMwLM4&t=9s
 
 ### Dynamic ad insertion (DAI or SSAI) works in Youtube, Facebook, Netflix
 
