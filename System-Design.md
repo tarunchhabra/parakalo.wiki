@@ -104,3 +104,7 @@ https://aws.amazon.com/big-data/what-is-spark/
 
 ### Video Processing and Adding Ad in Video
 
+
+### Messaging - Kafka, rabbitMQ, SNS, SQS, ActiveMQ
+
+https://www.youtube.com/watch?v=4R5PF-UbJBs
