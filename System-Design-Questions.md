@@ -54,6 +54,10 @@ https://www.youtube.com/watch?v=raOFSRlKfKw
 https://www.youtube.com/watch?v=2xrm19ugDls
 
 
+### Spotify, Apple Music
+
+https://www.youtube.com/watch?v=ks-CS41AiQs
+
 ## Location based applications
 
 ### Yelp, TripAdvisor
