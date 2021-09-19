@@ -28,6 +28,8 @@ https://www.youtube.com/watch?v=8K2_BJpVSjQ
 
 ### Netflix, Amazon Prime, Youtube - Streaming Data
 
+**Video Upload** - https://support.google.com/youtube/answer/71673?hl=en&co=GENIE.Platform%3DDesktop#:~:text=By%20default%2C%20you%20can%20upload,videos%20longer%20than%2015%20minutes.
+
 https://www.youtube.com/watch?v=lYoSd2WCJTo&t=907s
 
 **Video Processing** -  https://www.youtube.com/watch?v=x9Hrn0oNmJM
