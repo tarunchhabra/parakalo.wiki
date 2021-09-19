@@ -86,9 +86,11 @@ IMDG - https://hazelcast.com/glossary/in-memory-data-grid/
 
 https://reflectoring.io/spring-boot-hazelcast/
 
-Caching Patterns- https://hazelcast.com/blog/a-hitchhikers-guide-to-caching-patterns/
+**Caching Patterns**- https://hazelcast.com/blog/a-hitchhikers-guide-to-caching-patterns/
 
-Cache eviction strategies - Read Hazelcast PDF
+**Caching Creation Patterns** - https://hazelcast.com/blog/architectural-patterns-for-caching-microservices/
+
+Cache Access eviction strategies - Read Hazelcast PDF - LRU, LFU
 
 
 ### Security - SAML, OpenId, OAuth2.0
