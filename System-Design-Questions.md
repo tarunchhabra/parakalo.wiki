@@ -102,6 +102,14 @@ https://www.youtube.com/watch?v=CeGtqouT8eA
 https://www.youtube.com/watch?v=xrYTjaK5QVM
 
 
+### Google Docs - Collaborative Editor
+
+
+Part-1 - https://www.youtube.com/watch?v=2auwirNBvGg
+
+Part-2 - https://www.youtube.com/watch?v=U2lVmSlDJhg
+
+Extra - https://www.youtube.com/watch?v=jIR0Ngov7vo
 ### Web crawler
 
 https://www.youtube.com/watch?v=BKZxZwUgL3Y
