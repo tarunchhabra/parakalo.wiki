@@ -110,6 +110,10 @@ Part-1 - https://www.youtube.com/watch?v=2auwirNBvGg
 Part-2 - https://www.youtube.com/watch?v=U2lVmSlDJhg
 
 Extra - https://www.youtube.com/watch?v=jIR0Ngov7vo
+
+https://www.linkedin.com/pulse/system-design-google-docs-rahul-arram/
+
+https://www.linkedin.com/pulse/google-docs-high-level-system-design-murat-atak/
 ### Web crawler
 
 https://www.youtube.com/watch?v=BKZxZwUgL3Y
