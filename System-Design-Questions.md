@@ -117,3 +117,18 @@ https://www.linkedin.com/pulse/google-docs-high-level-system-design-murat-atak/
 ### Web crawler
 
 https://www.youtube.com/watch?v=BKZxZwUgL3Y
+
+
+### E-commerce Website - Amazon, Flipkart
+
+
+
+### E-commerce Platform - Shopify
+
+
+https://www.youtube.com/watch?v=N8NWDHgWA28
+
+https://www.youtube.com/watch?v=lEL4F_0J3l8
+
+
+
