@@ -64,6 +64,9 @@ https://www.youtube.com/watch?v=ks-CS41AiQs
 
 https://www.youtube.com/watch?v=TCP5iPy8xqo
 
+https://www.youtube.com/watch?v=tu6QKpV7GiI
+
+https://astikanand.github.io/techblogs/high-level-system-design/design-yelp-or-nearby
 
 
 
@@ -80,7 +83,16 @@ https://www.codekarle.com/system-design/Google_Maps-system-design.html
 https://www.youtube.com/watch?v=CXdaPETE7iE
 
 
-Ola/Uber/Lyft
+### Designing a location database
+
+https://www.youtube.com/watch?v=OcUKFIjhKu0&t=824s
+
+### Dating App - Tinder 
+
+https://www.youtube.com/watch?v=tndzLznxq40
+
+
+### Ola/Uber/Lyft
 
 https://www.youtube.com/watch?v=Tp8kpMe-ZKw
 
