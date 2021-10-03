@@ -1,4 +1,6 @@
+# AWS Well-Architected
 
+https://www.youtube.com/watch?v=GhTC-pMgOjc&list=PLhr1KZpdzukdc8hT9hCF8hwfWkYAX-frO
 
 ## 1) AWS Cognito - 
 
@@ -131,3 +133,8 @@ Also see Nana video for Prometheus
 Amazon Keyspaces (for Apache Cassandra)  - fully managed Cassandra, IOT, large volume of timeseries data
 
 https://aws.amazon.com/keyspaces/
+
+
+## AWS Kinesis
+
+https://www.youtube.com/watch?v=07iZOEl0knc
