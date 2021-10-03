@@ -2,6 +2,14 @@
 
 https://www.youtube.com/watch?v=GhTC-pMgOjc&list=PLhr1KZpdzukdc8hT9hCF8hwfWkYAX-frO
 
+# AWS Architectures in Real systems
+
+https://www.youtube.com/watch?v=2XVgpMwY5iE&list=PLhr1KZpdzukdeX8mQ2qO73bg6UKQHYsHb
+
+# AWS Services
+
+https://www.youtube.com/watch?v=nlt0lnn11ts&list=PLC1EA73D8914686E5
+
 ## 1) AWS Cognito - 
 
 Amazon Cognito provides authentication, authorization, and user management for your web and mobile apps. Your users can sign in directly with a user name and password, or through a third party such as Facebook, Amazon, Google or Apple.
