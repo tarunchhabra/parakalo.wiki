@@ -62,6 +62,9 @@ https://www.nginx.com/resources/glossary/load-balancing/
 
 ## API Gateway
 
+https://www.youtube.com/watch?v=TYw-lzL3-Kc
+
+https://www.youtube.com/watch?v=1vjOv_f9L8I
 
 ## Databases
 
