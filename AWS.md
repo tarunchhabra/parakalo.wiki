@@ -78,15 +78,39 @@ Disadvantage : It can not perform API composition logic. Solution -https://docs.
 
 # Observability with AWS
 
-Tracing - https://aws.amazon.com/xray/ 
+**Tracing with AWS Distro and AWS Xray **
+
+X-Ray - 
+
+https://aws.amazon.com/xray/ 
+
+https://docs.aws.amazon.com/xray/latest/devguide/aws-xray.html
+
+https://aws.amazon.com/xray/features/
+
+https://aws.amazon.com/otel/faqs/
+
+
+### AWS Distro for OpenTelemetry
 
 https://aws.amazon.com/otel/?otel-blogs.sort-by=item.additionalFields.createdDate&otel-blogs.sort-order=desc
 
+We can migrate from xRay tracing to AWS Distro open telemetry tracing -
+ 
 https://aws.amazon.com/blogs/opensource/migrating-x-ray-tracing-to-aws-distro-for-opentelemetry/
 
-Monitoring with AWS prometheues  - https://www.youtube.com/watch?v=hAnSqrL8Hfc
+https://aws.amazon.com/blogs/opensource/tracing-aws-lambda-functions-in-aws-x-ray-with-opentelemetry/
 
-Also see Nana video
+
+
+### Monitoring with AWS Prometheus -
+
+**Amazon Managed Service for Prometheus (AMP)** -  https://www.youtube.com/watch?v=hAnSqrL8Hfc
+
+Also see Nana video for Prometheus
+
+
+**Amazon Managed Service for Grafana (AMG)**
 
 
 
