@@ -73,3 +73,22 @@ Using API Gateway, you can create RESTful APIs and WebSocket APIs that enable re
 https://aws.amazon.com/api-gateway/
 
 Disadvantage : It can not perform API composition logic. Solution -https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-data-persistence/api-composition.html
+
+
+
+# Observability with AWS
+
+Tracing - https://aws.amazon.com/xray/ 
+
+https://aws.amazon.com/otel/?otel-blogs.sort-by=item.additionalFields.createdDate&otel-blogs.sort-order=desc
+
+https://aws.amazon.com/blogs/opensource/migrating-x-ray-tracing-to-aws-distro-for-opentelemetry/
+
+Monitoring with AWS prometheues  - https://www.youtube.com/watch?v=hAnSqrL8Hfc
+
+Also see Nana video
+
+
+
+
+
