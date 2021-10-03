@@ -15,6 +15,8 @@ https://www.youtube.com/watch?v=ldqG7Qvo3Lg
 
 https://www.geeksforgeeks.org/differences-between-tcp-and-udp/
 
+**HTTP**: https://www.youtube.com/watch?v=1vjOv_f9L8I
+
 
 ## How does the INTERNET work?
 
