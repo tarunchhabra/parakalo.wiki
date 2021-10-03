@@ -126,9 +126,16 @@ Extra - https://www.youtube.com/watch?v=jIR0Ngov7vo
 https://www.linkedin.com/pulse/system-design-google-docs-rahul-arram/
 
 https://www.linkedin.com/pulse/google-docs-high-level-system-design-murat-atak/
+
 ### Web crawler
 
 https://www.youtube.com/watch?v=BKZxZwUgL3Y
+
+https://www.youtube.com/watch?v=vxqjjB3b-Zg
+
+https://github.com/donnemartin/system-design-primer/blob/master/solutions/system_design/web_crawler/README.md
+
+https://courses.systeminterview.com/courses/take/system-design-interview-an-insider-s-guide/texts/14742678-step-2-propose-high-level-design-and-get-buy-in
 
 
 ### E-commerce Website - Amazon, Flipkart
