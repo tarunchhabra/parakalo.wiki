@@ -126,6 +126,7 @@ APM - https://www.youtube.com/watch?v=QNaeegRFCzc
 
 Prometheus Monitoring works - https://www.youtube.com/watch?v=h4Sl21AKiDg
 
+Prometheus - https://www.infoq.com/articles/prometheus-monitor-applications-at-scale/
 
 ### SRE
 
