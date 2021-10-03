@@ -60,6 +60,9 @@ https://charlieinden.github.io/System-Design/2018-06-09_System-Design--Chapter-3
 https://www.nginx.com/resources/glossary/load-balancing/
 
 
+## API Gateway
+
+
 ## Databases
 
 https://blog.tryexponent.com/sql-vs-nosql/
