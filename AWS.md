@@ -62,7 +62,7 @@ AWS Shield is a managed Distributed Denial of Service (DDoS) protection service 
 https://aws.amazon.com/shield/?whats-new-cards.sort-by=item.additionalFields.postDateTime&whats-new-cards.sort-order=desc
 
 
-**8) Amazon API Gateway - ** 
+## 8) Amazon API Gateway - 
 
 Amazon API Gateway is a fully managed service that makes it easy for developers to create, publish, maintain, monitor, and secure APIs at any scale. 
 
@@ -75,6 +75,16 @@ https://aws.amazon.com/api-gateway/
 Disadvantage : It can not perform API composition logic. Solution -https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-data-persistence/api-composition.html
 
 
+
+## AWS Step Functions
+
+https://docs.aws.amazon.com/step-functions/latest/dg/welcome.html
+
+https://aws.amazon.com/step-functions/?step-functions.sort-by=item.additionalFields.postDateTime&step-functions.sort-order=desc
+
+https://aws.amazon.com/step-functions/use-cases/
+
+https://www.infoq.com/news/2021/06/step-functions-workflow-studio/
 
 # Observability with AWS
 
