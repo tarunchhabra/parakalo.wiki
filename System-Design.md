@@ -36,6 +36,18 @@ https://blog.tryexponent.com/cap-theorem/
 
 https://www.ibm.com/cloud/learn/cap-theorem
 
+
+## Web server and Application Server
+
+https://www.nginx.com/resources/glossary/application-server-vs-web-server/
+
+https://www.educative.io/edpresso/web-server-vs-application-server
+
+https://www.quora.com/Do-we-need-a-web-server-and-an-application-server-for-an-e-commerce-website-or-only-an-application-server
+
+https://www.ibm.com/cloud/learn/web-server-vs-application-server
+
+
 ## load-balancing
 
 
