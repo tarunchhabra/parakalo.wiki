@@ -105,6 +105,8 @@ https://aws.amazon.com/blogs/opensource/tracing-aws-lambda-functions-in-aws-x-ra
 
 ### Monitoring with AWS Prometheus -
 
+https://aws.amazon.com/prometheus/
+
 **Amazon Managed Service for Prometheus (AMP)** -  https://www.youtube.com/watch?v=hAnSqrL8Hfc
 
 Also see Nana video for Prometheus
@@ -114,5 +116,8 @@ Also see Nana video for Prometheus
 
 
 
+# AWS Databases
 
+Amazon Keyspaces (for Apache Cassandra)  - fully managed Cassandra, IOT, large volume of timeseries data
 
+https://aws.amazon.com/keyspaces/
