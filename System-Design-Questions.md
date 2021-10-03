@@ -133,6 +133,8 @@ https://www.youtube.com/watch?v=BKZxZwUgL3Y
 
 ### E-commerce Website - Amazon, Flipkart
 
+With AWS - https://www.youtube.com/watch?v=a0sktLZBGp4
+
 
 
 ### E-commerce Platform - Shopify
