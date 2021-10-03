@@ -116,3 +116,18 @@ https://www.youtube.com/watch?v=4R5PF-UbJBs
 
 
 PUT vs PATCH
+
+
+### Observability
+
+Observability vs. APM vs. Monitoring - https://www.youtube.com/watch?v=CAQ_a2-9UOI
+
+APM - https://www.youtube.com/watch?v=QNaeegRFCzc
+
+Prometheus Monitoring works - https://www.youtube.com/watch?v=h4Sl21AKiDg
+
+
+### SRE
+
+Google SRE - https://www.youtube.com/watch?v=uTEL8Ff1Zvk&list=PLIivdWyY5sqJrKl7D2u-gmis8h9K66qoj
+
