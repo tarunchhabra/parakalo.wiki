@@ -129,6 +129,8 @@ https://aws.amazon.com/big-data/what-is-spark/
 
 https://www.youtube.com/watch?v=4R5PF-UbJBs
 
+RabbitMQ- https://www.youtube.com/watch?v=7rkeORD4jSw
+
 **Pub-Sub** -  https://www.youtube.com/watch?v=FMhbR_kQeHw
 
 ### Change Data Capture
