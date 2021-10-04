@@ -16,6 +16,8 @@ https://www.youtube.com/watch?v=YyOXt2MEkv4
 
 https://www.youtube.com/watch?v=iWEWPWM-NG8
 
+https://aws.amazon.com/solutions/case-studies/airbnb/
+
 Airbnb platform dev - https://www.youtube.com/watch?v=N1BWMW9NEQc
 
 ### Social Media - Facebook/Twitter
