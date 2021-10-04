@@ -138,9 +138,15 @@ Also see Nana video for Prometheus
 
 # AWS Databases
 
-Amazon Keyspaces (for Apache Cassandra)  - fully managed Cassandra, IOT, large volume of timeseries data
+1) Amazon Keyspaces (for Apache Cassandra)  - fully managed Cassandra, IOT, large volume of timeseries data
 
 https://aws.amazon.com/keyspaces/
+
+2) AWS OpenSearch (Managed Elastic Search)
+
+https://www.youtube.com/watch?v=nlt0lnn11ts&list=PLC1EA73D8914686E5
+
+
 
 
 ## AWS Kinesis
