@@ -131,6 +131,12 @@ https://www.youtube.com/watch?v=4R5PF-UbJBs
 
 **Pub-Sub** -  https://www.youtube.com/watch?v=FMhbR_kQeHw
 
+### Change Data Capture
+
+https://developers.redhat.com/blog/2020/04/14/capture-database-changes-with-debezium-apache-kafka-connectors#
+
+https://www.striim.com/change-data-capture-cdc-what-it-is-and-how-it-works/
+
 
 ### API
 
