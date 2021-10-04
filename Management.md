@@ -9,3 +9,8 @@ https://www.codementor.io/blog/how-to-be-the-engineering-manager-your-company-ne
 ### how-to-help-an-underperformer
 
 https://hbr.org/2014/06/how-to-help-an-underperformer
+
+
+### Culture
+
+https://medium.com/airbnb-engineering/engineering-culture-at-airbnb-345797c17cbe#.xvzkgiwml
