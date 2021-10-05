@@ -74,6 +74,8 @@ https://blog.tryexponent.com/sql-vs-nosql/
 
 https://www.youtube.com/watch?v=cODCpXtPHbQ&list=PLhgw50vUymycJPN6ZbGTpVKAJ0cL4OEH3&index=2
 
+https://www.youtube.com/watch?v=5EnEELn4IL4&list=PLf1ixTn00SJZF0ojUcYEacuxXm-W-Wvwr
+
 https://igotanoffer.com/blogs/tech/databases-system-design-interview
 
 ### Sharding
