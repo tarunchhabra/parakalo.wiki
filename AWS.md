@@ -149,6 +149,8 @@ https://www.youtube.com/watch?v=nlt0lnn11ts&list=PLC1EA73D8914686E5
 
 # Analytics with AWS services - Kinesis, EMR, Athena, Redshift
 
+https://www.youtube.com/watch?v=wEOm6aiN4ww
+
 ## AWS EMR
 
 https://aws.amazon.com/emr/
