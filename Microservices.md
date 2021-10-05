@@ -39,6 +39,10 @@ Can you return a default value?
 https://dzone.com/articles/making-your-microservices-resilient-and-fault-tole-1
 
 https://eng.uber.com/service-oriented-architecture/
+
+https://eng.uber.com/gatewayuberapi/
+
+
 ########################## Tools used in microservices
 
 Deployment: Istio, docker, k8s - building microservices
