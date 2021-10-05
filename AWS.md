@@ -160,6 +160,14 @@ https://aws.amazon.com/emr/
 https://www.youtube.com/watch?v=07iZOEl0knc
 
 
+Kinesis Data Streams
+
+Kinesis Video Streams - https://aws.amazon.com/kinesis/video-streams
+
+Kinesis Data Firehose - https://aws.amazon.com/kinesis/data-firehose/
+
+Kinesis Data Analytics - https://aws.amazon.com/kinesis/data-analytics/
+
 https://www.saashub.com/compare-amazon-emr-vs-amazon-kinesis
 
 https://aws.amazon.com/blogs/aws/process-streaming-data-with-kinesis-and-elastic-mapreduce/
