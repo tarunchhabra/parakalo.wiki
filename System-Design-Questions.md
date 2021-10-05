@@ -117,6 +117,8 @@ https://www.youtube.com/watch?v=tndzLznxq40
 
 ### Ola/Uber/Lyft
 
+https://eng.uber.com/gatewayuberapi/
+
 https://www.youtube.com/watch?v=Tp8kpMe-ZKw
 
 https://www.youtube.com/watch?v=J3DY3Te3A_A
