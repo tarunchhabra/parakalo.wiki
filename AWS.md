@@ -160,5 +160,9 @@ https://www.youtube.com/watch?v=07iZOEl0knc
 
 https://www.saashub.com/compare-amazon-emr-vs-amazon-kinesis
 
+https://aws.amazon.com/blogs/aws/process-streaming-data-with-kinesis-and-elastic-mapreduce/
+
+https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-kinesis.html
+
 
 ## AWS Redshift
