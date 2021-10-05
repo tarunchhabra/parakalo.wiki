@@ -147,8 +147,18 @@ https://aws.amazon.com/keyspaces/
 https://www.youtube.com/watch?v=nlt0lnn11ts&list=PLC1EA73D8914686E5
 
 
+# Analytics with AWS services - Kinesis, EMR, Athena, Redshift
 
+## AWS EMR
+
+https://aws.amazon.com/emr/
 
 ## AWS Kinesis
 
 https://www.youtube.com/watch?v=07iZOEl0knc
+
+
+https://www.saashub.com/compare-amazon-emr-vs-amazon-kinesis
+
+
+## AWS Redshift
