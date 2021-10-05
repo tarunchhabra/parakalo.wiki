@@ -176,3 +176,11 @@ https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-kinesis.html
 
 
 ## AWS Redshift
+
+https://aws.amazon.com/redshift/
+
+Redshift Spectrum - https://docs.aws.amazon.com/redshift/latest/dg/c-getting-started-using-spectrum.html
+
+## AWS Athena
+
+https://aws.amazon.com/athena
