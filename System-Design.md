@@ -52,6 +52,8 @@ https://www.ibm.com/cloud/learn/web-server-vs-application-server
 
 ## load-balancing
 
+https://www.youtube.com/watch?v=1ALgz-q8FMA
+
 
 https://avinetworks.com/what-is-load-balancing/#:~:text=Load%20balancers%20conduct%20continuous%20health,to%20cope%20with%20increased%20demand.
 
