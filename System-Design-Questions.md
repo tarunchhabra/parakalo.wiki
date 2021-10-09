@@ -1,3 +1,23 @@
+Mental Map or Template for System Design question
+
+Use DNS route 53
+Use CDN
+Use ELB 
+Use API gateway (BFF pattern)
+Use EKS + Ingress + ALB/NLB
+Use LB for databases in between service and DB
+
+
+Follow up :
+Scale RDBMS - Master Slave replicas (Sync/ Async replication) --> Sharding 
+
+
+https://aws.amazon.com/blogs/database/scaling-your-amazon-rds-instance-vertically-and-horizontally/
+
+https://aws.amazon.com/blogs/database/sharding-with-amazon-relational-database-service/
+
+
+
 ## Capacity Estimation
 
 https://www.youtube.com/watch?v=-wFLmGiOWEI
@@ -21,6 +41,14 @@ https://aws.amazon.com/solutions/case-studies/airbnb/
 Airbnb platform dev - https://www.youtube.com/watch?v=N1BWMW9NEQc
 
 ### Social Media - Facebook/Twitter
+
+Real twitter working - https://www.youtube.com/watch?v=J5auCY4ajK8
+
+https://www.infoq.com/presentations/Real-Time-Delivery-Twitter/
+
+
+
+https://www.youtube.com/watch?v=wYk0xPP_P_8
 
 ### Photo sharing App Instagram
 
