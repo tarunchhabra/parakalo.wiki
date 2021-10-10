@@ -7,10 +7,6 @@ Use API gateway (BFF pattern)
 Use EKS + Ingress + ALB/NLB
 Use LB for databases in between service and DB
 
-
-Store photos :  RDBMS + S3 https://www.youtube.com/watch?v=MT-YuUSA0bg
-
-
 Follow up :
 Scale RDBMS - Master Slave replicas (Sync/ Async replication) --> Sharding 
 
@@ -18,6 +14,25 @@ Scale RDBMS - Master Slave replicas (Sync/ Async replication) --> Sharding
 https://aws.amazon.com/blogs/database/scaling-your-amazon-rds-instance-vertically-and-horizontally/
 
 https://aws.amazon.com/blogs/database/sharding-with-amazon-relational-database-service/
+
+Store photos :  RDBMS + S3 https://www.youtube.com/watch?v=MT-YuUSA0bg
+Retrieve Photos : https://www.youtube.com/watch?v=M21vVgqekbU
+
+https://www.youtube.com/watch?v=QyY5gqCnCzM
+
+CDN  
+
+https://www.youtube.com/watch?v=ZLDcNZ_rXJ4
+
+https://www.youtube.com/watch?v=IxYkEyb1OIo
+
+https://www.youtube.com/watch?v=UssfEJHcPhU
+
+https://www.youtube.com/watch?v=2WyfCTSEpyo
+
+Doubt - so Fb app will get the url of s3 for image or the CDN url ?
+
+
 
 
 
