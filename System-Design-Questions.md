@@ -8,6 +8,9 @@ Use EKS + Ingress + ALB/NLB
 Use LB for databases in between service and DB
 
 
+Store photos :  RDBMS + S3 https://www.youtube.com/watch?v=MT-YuUSA0bg
+
+
 Follow up :
 Scale RDBMS - Master Slave replicas (Sync/ Async replication) --> Sharding 
 
