@@ -43,6 +43,10 @@ https://www.youtube.com/watch?v=-wFLmGiOWEI
 **Capacity Estimation for Youtube** - https://www.youtube.com/watch?v=0myM0k1mjZw
 
 
+### Distributed ID generation
+https://www.youtube.com/watch?v=W6qURtqrldc
+https://avikdas.com/2020/03/23/scalability-concepts-distributed-id-generation.html
+
 
 ### URL Shortner
 
