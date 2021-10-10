@@ -93,6 +93,8 @@ https://www.youtube.com/watch?v=5faMjKuB9bc&list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPy
 
 ### Consistent Hashing
 
+https://www.youtube.com/watch?v=tHEyzVbl4bg
+
 https://www.freecodecamp.org/news/systems-design-for-interviews/#section-7-consistent-hashing
 
 https://learning.oreilly.com/videos/distributed-systems-in/9781491924914/9781491924914-video215269/
