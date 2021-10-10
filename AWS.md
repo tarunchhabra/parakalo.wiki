@@ -184,3 +184,7 @@ Redshift Spectrum - https://docs.aws.amazon.com/redshift/latest/dg/c-getting-sta
 ## AWS Athena
 
 https://aws.amazon.com/athena
+
+##AWS Glue - fully managed ETL (extract, transform, and load) service 
+
+https://docs.aws.amazon.com/glue/latest/dg/what-is-glue.html
