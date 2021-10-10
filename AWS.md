@@ -188,3 +188,10 @@ https://aws.amazon.com/athena
 ##AWS Glue - fully managed ETL (extract, transform, and load) service 
 
 https://docs.aws.amazon.com/glue/latest/dg/what-is-glue.html
+
+
+## AWS EventBridge - EventBridge (CloudWatch Events) helps you to respond to state changes in your AWS resources.
+
+With EventBridge (CloudWatch Events), you can create rules that match selected events in the stream and route them to your AWS Lambda function to take action.
+
+https://docs.aws.amazon.com/lambda/latest/dg/services-cloudwatchevents.html
