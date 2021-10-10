@@ -72,6 +72,7 @@ https://www.youtube.com/watch?v=wYk0xPP_P_8
 
 ### Facebook Messenger/Whatsapp
 
+http://blog.gainlo.co/index.php/2016/04/19/design-facebook-chat-function/
 
 ### Top K Songs, Videos, Items, Products
 
