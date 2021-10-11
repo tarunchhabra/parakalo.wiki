@@ -74,6 +74,8 @@ https://www.youtube.com/watch?v=1vjOv_f9L8I
 
 https://blog.tryexponent.com/sql-vs-nosql/
 
+https://neo4j.com/blog/aggregate-stores-tour/
+
 https://neo4j.com/blog/why-graph-data-relationships-matter
 
 https://www.youtube.com/watch?v=cODCpXtPHbQ&list=PLhgw50vUymycJPN6ZbGTpVKAJ0cL4OEH3&index=2
