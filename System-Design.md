@@ -74,6 +74,8 @@ https://www.youtube.com/watch?v=1vjOv_f9L8I
 
 https://blog.tryexponent.com/sql-vs-nosql/
 
+https://neo4j.com/blog/why-graph-data-relationships-matter
+
 https://www.youtube.com/watch?v=cODCpXtPHbQ&list=PLhgw50vUymycJPN6ZbGTpVKAJ0cL4OEH3&index=2
 
 https://www.youtube.com/watch?v=5EnEELn4IL4&list=PLf1ixTn00SJZF0ojUcYEacuxXm-W-Wvwr
