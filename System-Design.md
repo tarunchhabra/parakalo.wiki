@@ -84,6 +84,15 @@ https://www.youtube.com/watch?v=5EnEELn4IL4&list=PLf1ixTn00SJZF0ojUcYEacuxXm-W-W
 
 https://igotanoffer.com/blogs/tech/databases-system-design-interview
 
+### Database Replication
+
+https://www.youtube.com/watch?v=5u7QGpsceuE
+
+### Read after write inconsistency
+
+https://avikdas.com/2020/04/13/scalability-concepts-read-after-write-consistency.html
+
+
 ### Sharding
 
 https://igotanoffer.com/blogs/tech/sharding-system-design-interview
@@ -144,6 +153,8 @@ RabbitMQ- https://www.youtube.com/watch?v=7rkeORD4jSw
 **Pub-Sub** -  https://www.youtube.com/watch?v=FMhbR_kQeHw
 
 ### Change Data Capture
+
+https://cloud.google.com/blog/products/databases/new-cloud-based-cdc-replication-across-databases
 
 https://developers.redhat.com/blog/2020/04/14/capture-database-changes-with-debezium-apache-kafka-connectors#
 
