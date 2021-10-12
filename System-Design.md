@@ -84,6 +84,12 @@ https://www.youtube.com/watch?v=5EnEELn4IL4&list=PLf1ixTn00SJZF0ojUcYEacuxXm-W-W
 
 https://igotanoffer.com/blogs/tech/databases-system-design-interview
 
+
+### Database Scaling
+
+https://www.youtube.com/watch?v=dkhOZOmV7Fo
+
+
 ### Database Replication
 
 https://www.youtube.com/watch?v=5u7QGpsceuE
