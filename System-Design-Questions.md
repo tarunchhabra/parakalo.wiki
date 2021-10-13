@@ -43,12 +43,18 @@ https://www.youtube.com/watch?v=-wFLmGiOWEI
 **Capacity Estimation for Youtube** - https://www.youtube.com/watch?v=0myM0k1mjZw
 
 
-### Distributed ID generation
+### Distributed ID generation (Key Generation Service)
+
 https://www.youtube.com/watch?v=W6qURtqrldc
+
 https://avikdas.com/2020/03/23/scalability-concepts-distributed-id-generation.html
 
 
 ### URL Shortner
+
+https://www.educative.io/courses/grokking-the-system-design-interview/m2ygV4E81AR#b.-Generating-keys-offline
+
+https://nlogn.in/designing-a-realtime-scalable-url-shortening-service-like-tiny-url/
 
 ### AirBnb/Booking
 
