@@ -13,6 +13,7 @@ DNS - https://aws.amazon.com/route53/what-is-dns/
 
 https://www.youtube.com/watch?v=ldqG7Qvo3Lg
 
+https://www.ibm.com/docs/en/zos/2.2.0?topic=internets-tcpip-tcp-udp-ip-protocols
 https://www.geeksforgeeks.org/differences-between-tcp-and-udp/
 
 **HTTP**: https://www.youtube.com/watch?v=1vjOv_f9L8I
@@ -101,6 +102,8 @@ https://avikdas.com/2020/04/13/scalability-concepts-read-after-write-consistency
 
 ### Sharding
 
+GS - https://www.youtube.com/watch?v=5faMjKuB9bc
+
 https://igotanoffer.com/blogs/tech/sharding-system-design-interview
 
 https://blog.tryexponent.com/what-is-system-design-in-technical-program-management/
@@ -108,6 +111,8 @@ https://blog.tryexponent.com/what-is-system-design-in-technical-program-manageme
 https://www.freecodecamp.org/news/systems-design-for-interviews/#section-8-databases
 
 https://www.youtube.com/watch?v=5faMjKuB9bc&list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX&index=8
+
+Sharding in Oracle - https://www.youtube.com/watch?v=9sXYEM5s15A
 
 
 ### Consistent Hashing
@@ -170,7 +175,9 @@ https://www.striim.com/change-data-capture-cdc-what-it-is-and-how-it-works/
 ### API
 
 
-PUT vs PATCH
+### PUT vs PATCH
+
+https://www.baeldung.com/http-put-patch-difference-spring
 
 
 ### Observability
@@ -190,3 +197,18 @@ Google SRE - https://www.youtube.com/watch?v=uTEL8Ff1Zvk&list=PLIivdWyY5sqJrKl7D
 ### Options for orchestrating periodic tasks
 
 https://lethain.com/orchestrating-periodic-tasks/
+
+
+### Rate Limiting
+
+https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/
+
+https://www.baeldung.com/spring-bucket4j
+
+https://www.baeldung.com/spring-retry
+
+https://spring.io/blog/2021/04/05/api-rate-limiting-with-spring-cloud-gateway
+
+### Exponential Backoff
+
+### BackPressure
