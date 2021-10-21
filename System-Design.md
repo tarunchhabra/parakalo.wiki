@@ -51,7 +51,7 @@ https://www.quora.com/Do-we-need-a-web-server-and-an-application-server-for-an-e
 https://www.ibm.com/cloud/learn/web-server-vs-application-server
 
 
-## load-balancing
+## Load-balancing
 
 https://www.youtube.com/watch?v=1ALgz-q8FMA
 
@@ -59,10 +59,26 @@ https://www.youtube.com/watch?v=1ALgz-q8FMA
 https://avinetworks.com/what-is-load-balancing/#:~:text=Load%20balancers%20conduct%20continuous%20health,to%20cope%20with%20increased%20demand.
 
 
-
 https://charlieinden.github.io/System-Design/2018-06-09_System-Design--Chapter-3--Load-Balancing-e1c89148e37.html
 
 https://www.nginx.com/resources/glossary/load-balancing/
+
+
+### Reverse Proxy
+
+
+### Consistent Hashing
+
+https://www.youtube.com/watch?v=tHEyzVbl4bg
+
+https://www.freecodecamp.org/news/systems-design-for-interviews/#section-7-consistent-hashing
+
+https://learning.oreilly.com/videos/distributed-systems-in/9781491924914/9781491924914-video215269/
+
+https://www.youtube.com/watch?v=zaRkONvyGr8&list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX&index=5
+
+
+### Consistent Hashing and solving the problem of load balancing with consistent hashing
 
 
 ## API Gateway
@@ -85,8 +101,14 @@ https://www.youtube.com/watch?v=5EnEELn4IL4&list=PLf1ixTn00SJZF0ojUcYEacuxXm-W-W
 
 https://igotanoffer.com/blogs/tech/databases-system-design-interview
 
+Database Indexing 
 
-### Database Scaling
+SQL DB - https://www.youtube.com/watch?v=Le74ewlajxg
+
+No SQL DB - https://www.youtube.com/watch?v=mTNkqMDCasI
+
+
+### Database Scaling - 
 
 https://www.youtube.com/watch?v=dkhOZOmV7Fo
 
@@ -115,15 +137,6 @@ https://www.youtube.com/watch?v=5faMjKuB9bc&list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPy
 Sharding in Oracle - https://www.youtube.com/watch?v=9sXYEM5s15A
 
 
-### Consistent Hashing
-
-https://www.youtube.com/watch?v=tHEyzVbl4bg
-
-https://www.freecodecamp.org/news/systems-design-for-interviews/#section-7-consistent-hashing
-
-https://learning.oreilly.com/videos/distributed-systems-in/9781491924914/9781491924914-video215269/
-
-https://www.youtube.com/watch?v=zaRkONvyGr8&list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX&index=5
 
 
 ### Caching
