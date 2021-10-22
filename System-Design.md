@@ -63,6 +63,8 @@ https://charlieinden.github.io/System-Design/2018-06-09_System-Design--Chapter-3
 
 https://www.nginx.com/resources/glossary/load-balancing/
 
+Active-Active and Active-Passive  -  https://www.youtube.com/watch?v=d-Bfi5qywFo
+
 
 ### Reverse Proxy
 
