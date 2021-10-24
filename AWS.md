@@ -151,6 +151,9 @@ https://www.youtube.com/watch?v=nlt0lnn11ts&list=PLC1EA73D8914686E5
 
 https://www.youtube.com/watch?v=wEOm6aiN4ww
 
+
+Batch and Stream processing with AWS - https://aws.amazon.com/streaming-data/
+
 ## AWS EMR
 
 https://aws.amazon.com/emr/
@@ -159,6 +162,7 @@ https://aws.amazon.com/emr/
 
 https://www.youtube.com/watch?v=07iZOEl0knc
 
+https://docs.aws.amazon.com/kinesisanalytics/latest/dev/how-it-works.html
 
 Kinesis Data Streams
 
@@ -195,3 +199,18 @@ https://docs.aws.amazon.com/glue/latest/dg/what-is-glue.html
 With EventBridge (CloudWatch Events), you can create rules that match selected events in the stream and route them to your AWS Lambda function to take action.
 
 https://docs.aws.amazon.com/lambda/latest/dg/services-cloudwatchevents.html
+
+## AWS Data pipeline- service that helps you reliably process and move data between different AWS compute and storage services. It makes it easy to schedule regular data movement and data processing activities in the AWS cloud. 
+
+
+https://aws.amazon.com/datapipeline/
+
+https://aws.amazon.com/datapipeline/faqs/
+
+## AWS DataSync
+
+AWS DataSync reduces the complexity and cost of online data transfer, making it simple to transfer datasets between on-premises storage systems and AWS Storage services, and between
+
+https://aws.amazon.com/datasync/
+
+https://aws.amazon.com/datasync/faqs/
