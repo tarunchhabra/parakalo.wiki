@@ -149,6 +149,8 @@ https://www.youtube.com/watch?v=nlt0lnn11ts&list=PLC1EA73D8914686E5
 
 # Analytics with AWS services - Kinesis, EMR, Athena, Redshift
 
+https://aws.amazon.com/blogs/big-data/aws-serverless-data-analytics-pipeline-reference-architecture/
+
 https://www.youtube.com/watch?v=wEOm6aiN4ww
 
 
@@ -220,6 +222,14 @@ https://aws.amazon.com/datasync/
 https://aws.amazon.com/datasync/faqs/
 
 
-Amazon AppFlow
+## Amazon AppFlow
 https://aws.amazon.com/appflow/
+
+## Amazon Step function - to create workflows
+
+https://aws.amazon.com/step-functions/
+
+## Amazon Athena - Serverless servic,e an interactive query service that makes it easy to analyze data in Amazon S3 using standard SQL
+
+https://aws.amazon.com/athena/
 
