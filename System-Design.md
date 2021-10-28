@@ -14,10 +14,12 @@ DNS - https://aws.amazon.com/route53/what-is-dns/
 https://www.youtube.com/watch?v=ldqG7Qvo3Lg
 
 https://www.ibm.com/docs/en/zos/2.2.0?topic=internets-tcpip-tcp-udp-ip-protocols
+
 https://www.geeksforgeeks.org/differences-between-tcp-and-udp/
 
 **HTTP**: https://www.youtube.com/watch?v=1vjOv_f9L8I
 
+**HTTPS** : https://www.cloudflare.com/en-in/learning/ssl/what-is-https/
 
 ## How does the INTERNET work?
 
