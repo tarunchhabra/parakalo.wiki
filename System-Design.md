@@ -227,3 +227,21 @@ https://spring.io/blog/2021/04/05/api-rate-limiting-with-spring-cloud-gateway
 ### Exponential Backoff
 
 ### BackPressure
+
+
+
+### DDD - Domain Driven Design
+
+https://www.youtube.com/watch?v=ZZp9RQEGeqQ
+
+1) Ubiquitous language within a bounded context.
+2) Tactical patterns - Aggregates
+
+
+FrontEnd 
+
+Micro frontEnds
+
+SSR - server side rendering 
+
+
