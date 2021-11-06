@@ -1,3 +1,5 @@
+https://aws.amazon.com/blogs/architecture/what-to-consider-when-selecting-a-region-for-your-workloads/
+
 # AWS Well-Architected
 
 https://www.youtube.com/watch?v=GhTC-pMgOjc&list=PLhr1KZpdzukdc8hT9hCF8hwfWkYAX-frO
@@ -39,6 +41,15 @@ Route53 is a highly available and scalable cloud Domain Name System (DNS) web se
  Features such as Amazon Route 53 Traffic Flow and routing control help you improve reliability with easily-configured failover to reroute your users to an alternate location if your primary application endpoint becomes unavailable. 
 
 https://aws.amazon.com/route53/
+
+https://aws.amazon.com/route53/what-is-dns/
+
+https://aws.amazon.com/blogs/architecture/a-case-study-in-global-fault-isolation/
+
+https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/dns-failover.html
+
+https://aws.amazon.com/blogs/architecture/scale-your-web-application-one-step-at-a-time/
+
 
 ## 4) Amazon CloudFront 
 
@@ -232,4 +243,24 @@ https://aws.amazon.com/step-functions/
 ## Amazon Athena - Serverless servic,e an interactive query service that makes it easy to analyze data in Amazon S3 using standard SQL
 
 https://aws.amazon.com/athena/
+
+
+## DR in AWS
+
+https://aws.amazon.com/blogs/architecture/disaster-recovery-dr-architecture-on-aws-part-i-strategies-for-recovery-in-the-cloud/
+
+https://aws.amazon.com/blogs/architecture/disaster-recovery-dr-architecture-on-aws-part-iii-pilot-light-and-warm-standby/
+
+https://aws.amazon.com/blogs/architecture/disaster-recovery-dr-architecture-on-aws-part-iv-multi-site-active-active/
+
+https://aws.amazon.com/blogs/architecture/implementing-multi-region-disaster-recovery-using-event-driven-architecture/
+
+
+
+https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-workloads-on-aws.html
+
+https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/workload-architecture.html
+
+https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/welcome.html
+
 
