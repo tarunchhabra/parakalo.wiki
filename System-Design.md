@@ -63,6 +63,10 @@ https://charlieinden.github.io/System-Design/2018-06-09_System-Design--Chapter-3
 
 https://www.nginx.com/resources/glossary/load-balancing/
 
+https://docs.nginx.com/nginx/deployment-guides/amazon-web-services/route-53-global-server-load-balancing/
+
+https://www.nginx.com/blog/global-load-balancing-amazon-route-53-nginx-plus/
+
 Active-Active and Active-Passive  -  https://www.youtube.com/watch?v=d-Bfi5qywFo
 
 
