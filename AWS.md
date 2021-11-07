@@ -8,6 +8,8 @@ https://www.youtube.com/watch?v=GhTC-pMgOjc&list=PLhr1KZpdzukdc8hT9hCF8hwfWkYAX-
 
 https://www.youtube.com/watch?v=2XVgpMwY5iE&list=PLhr1KZpdzukdeX8mQ2qO73bg6UKQHYsHb
 
+Centralized logging - https://d1.awsstatic.com/architecture-diagrams/ArchitectureDiagrams/aws-centralized-logging-sol.pdf?did=wp_card&trk=wp_card
+
 # AWS Services
 
 https://www.youtube.com/watch?v=nlt0lnn11ts&list=PLC1EA73D8914686E5
@@ -56,6 +58,8 @@ https://aws.amazon.com/blogs/architecture/scale-your-web-application-one-step-at
 Amazon CloudFront is a fast content delivery network (CDN) service that securely delivers data, videos, applications, and APIs to customers globally with low latency, high transfer speeds.
 
 https://aws.amazon.com/cloudfront/
+
+https://d1.awsstatic.com/architecture-diagrams/ArchitectureDiagrams/cloudfront-real-time-monitoring-ra.pdf?did=wp_card&trk=wp_card
 
 5) Lambda@Edge
 
