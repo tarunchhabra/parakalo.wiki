@@ -142,6 +142,8 @@ https://www.youtube.com/watch?v=5faMjKuB9bc&list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPy
 
 Sharding in Oracle - https://www.youtube.com/watch?v=9sXYEM5s15A
 
+https://aws.amazon.com/blogs/database/sharding-with-amazon-relational-database-service/
+
 
 
 
