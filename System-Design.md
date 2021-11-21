@@ -4,6 +4,11 @@
 
 https://blog.tryexponent.com/what-is-system-design-in-technical-program-management/
 
+## How to know what Interviewer is asking and what to do in case you don't know solution for that problem
+
+
+https://www.youtube.com/watch?v=ks5l5hmlYm4
+
 
 ## Internet basics - Web Hosting, DNS, URL, User/Mobile request to Internet
 
