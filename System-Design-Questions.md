@@ -180,10 +180,22 @@ https://www.youtube.com/watch?v=Tp8kpMe-ZKw
 
 https://www.youtube.com/watch?v=J3DY3Te3A_A
 
+https://www.youtube.com/watch?v=KyCYyoGusqs
+
 https://www.youtube.com/watch?v=umWABit-wbk
 
 
 ### Google Search - Using Indexing, B Tree
+
+https://www.youtube.com/watch?v=LVV_93mBfSU
+
+https://www.youtube.com/watch?v=_0QOePCkyK4
+
+https://www.google.com/search/howsearchworks/how-search-works/organizing-information/
+
+Detailed - https://www.google.com/search/howsearchworks/
+
+Human Raters - https://www.youtube.com/watch?v=nmo3z8pHX1E
 
 https://www.youtube.com/watch?v=CeGtqouT8eA
 
