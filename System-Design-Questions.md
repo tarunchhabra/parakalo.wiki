@@ -246,4 +246,20 @@ https://www.youtube.com/watch?v=N8NWDHgWA28
 https://www.youtube.com/watch?v=lEL4F_0J3l8
 
 
+Payments System for Uber/Booking.com - 
+
+https://eng.uber.com/money-scale-strong-data/
+
+https://www.youtube.com/watch?v=5TD8m7w1xE0
+
+https://www.youtube.com/watch?v=mL0fzj7e6WU&t=575s
+
+https://www.linkedin.com/posts/alex-xu-a8131b11_systemdesign-architecture-aws-activity-6871136880562466816-qRZS
+
+https://www.youtube.com/watch?v=Dz6dAZs8Scg
+
+https://www.youtube.com/watch?v=GUurzvS3DlY
+
+https://stripe.com/docs/payments/intents?intent=payment
+
 
