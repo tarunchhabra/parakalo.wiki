@@ -28,6 +28,13 @@ https://www.geeksforgeeks.org/differences-between-tcp-and-udp/
 
 https://www.youtube.com/watch?v=Kb6qPHAxURU
 
+##  WebSockets, HTTP Long Polling, HTTP streaming, Server Sent Events
+
+https://www.youtube.com/watch?v=k56H0DHqu5Y
+
+
+https://www.youtube.com/watch?v=6RvlKYgRFYQ
+
 ## Distributed Systems - Redis, Cassandra, MongoDB, Kafka
 
 https://www.baeldung.com/cs/distributed-systems-guide
