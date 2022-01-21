@@ -20,6 +20,8 @@ https://www.youtube.com/watch?v=ldqG7Qvo3Lg
 
 TCP vs UDP : https://www.baeldung.com/udp-in-java
 
+DNS uses both TCP UDP - https://docs.microsoft.com/en-us/troubleshoot/windows-server/networking/dns-works-on-tcp-and-udp#:~:text=DNS%20uses%20TCP%20for%20Zone,information%20larger%20than%20512%20bytes.
+
 https://www.ibm.com/docs/en/zos/2.2.0?topic=internets-tcpip-tcp-udp-ip-protocols
 
 https://www.geeksforgeeks.org/differences-between-tcp-and-udp/
