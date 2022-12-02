@@ -263,3 +263,5 @@ https://www.youtube.com/watch?v=GUurzvS3DlY
 https://stripe.com/docs/payments/intents?intent=payment
 
 
+
+## Important topis & concerns in System design
