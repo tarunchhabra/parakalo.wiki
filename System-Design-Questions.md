@@ -49,6 +49,12 @@ https://www.youtube.com/watch?v=W6qURtqrldc
 
 https://avikdas.com/2020/03/23/scalability-concepts-distributed-id-generation.html
 
+https://awsbuilder.hashnode.dev/how-to-design-a-unique-id-generator
+
+https://www.callicoder.com/distributed-unique-id-sequence-number-generator/
+
+http://blog.gainlo.co/index.php/2016/06/07/random-id-generator/
+
 
 ### URL Shortner
 
