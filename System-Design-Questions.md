@@ -58,7 +58,14 @@ http://blog.gainlo.co/index.php/2016/06/07/random-id-generator/
 
 ### URL Shortner
 
-https://www.educative.io/courses/grokking-the-system-design-interview/m2ygV4E81AR#b.-Generating-keys-offline
+https://astikanand.github.io/techblogs/high-level-system-design/design-tiny-url-service
+https://github.com/Jeevan-kumar-Raj/Grokking-System-Design/blob/master/designs/short-url.md
+https://dev.to/karanpratapsingh/system-design-url-shortener-10i5
+
+
+https://www.codekarle.com/system-design/TinyUrl-system-design.html
+
+https://www.educative.io/courses/grokking-modern-system-design-interview-for-engineers-managers/gkxAvqVpV3D
 
 https://nlogn.in/designing-a-realtime-scalable-url-shortening-service-like-tiny-url/
 
