@@ -171,6 +171,8 @@ https://aws.amazon.com/caching/
 
 IMDG - https://hazelcast.com/glossary/in-memory-data-grid/
 
+https://hazelcast.com/blog/architectural-patterns-for-caching-microservices/
+
 https://reflectoring.io/spring-boot-hazelcast/
 
 **Caching Patterns**- https://hazelcast.com/blog/a-hitchhikers-guide-to-caching-patterns/
