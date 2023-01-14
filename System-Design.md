@@ -162,6 +162,11 @@ https://aws.amazon.com/blogs/database/sharding-with-amazon-relational-database-s
 
 
 
+## Database Performance
+
+https://www.youtube.com/watch?v=UT_TVldzA64
+
+
 
 ### Caching
 
