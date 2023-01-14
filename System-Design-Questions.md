@@ -277,4 +277,8 @@ https://stripe.com/docs/payments/intents?intent=payment
 
 
 
+## Stack overflow scale
+
+https://www.infoq.com/news/2015/06/scaling-stack-overflow/
+
 ## Important topis & concerns in System design
