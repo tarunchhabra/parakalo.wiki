@@ -73,6 +73,8 @@ https://nlogn.in/designing-a-realtime-scalable-url-shortening-service-like-tiny-
 
 https://www.codekarle.com/images/Airbnb.png
 
+https://www.youtube.com/watch?v=xaATn37Ar0c
+
 https://www.youtube.com/watch?v=YyOXt2MEkv4
 
 https://www.youtube.com/watch?v=iWEWPWM-NG8
