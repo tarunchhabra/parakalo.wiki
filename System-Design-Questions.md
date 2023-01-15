@@ -30,7 +30,9 @@ https://www.youtube.com/watch?v=UssfEJHcPhU
 
 https://www.youtube.com/watch?v=2WyfCTSEpyo
 
-Doubt - so Fb app will get the url of s3 for image or the CDN url ?
+https://www.youtube.com/watch?v=-bo7oVejgRM
+
+Doubt - so Fb app will get the url of s3 for image or the CDN url ? CDN url
 
 
 
