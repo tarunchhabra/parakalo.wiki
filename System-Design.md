@@ -164,7 +164,12 @@ https://aws.amazon.com/blogs/database/sharding-with-amazon-relational-database-s
 
 ## Database Performance
 
-https://www.youtube.com/watch?v=UT_TVldzA64
+https://www.y## outube.com/watch?v=UT_TVldzA64
+
+
+## Write Ahead logging for Durability and Reliability in Databases
+
+https://www.linkedin.com/pulse/database-reliability-write-ahead-logging-arpit-bhayani?trk=articles_directory
 
 
 
