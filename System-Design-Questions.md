@@ -159,6 +159,12 @@ https://www.youtube.com/watch?v=ks-CS41AiQs
 
 ### Yelp, TripAdvisor
 
+SQL DB to Geohashing approach-
+
+https://www.youtube.com/watch?v=UCaVJsyq8ac
+
+https://www.youtube.com/watch?v=M4lR_Va97cQ&list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8
+
 https://www.youtube.com/watch?v=TCP5iPy8xqo
 
 https://www.youtube.com/watch?v=tu6QKpV7GiI
