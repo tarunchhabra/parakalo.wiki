@@ -6,6 +6,10 @@ https://monzo.com/blog/2018/06/27/engineering-management-at-monzo
 
 https://www.linkedin.com/pulse/how-conduct-one-on-one-meetings-engineering-manager-hasitha-liyanage/
 
+Creating new data analytics team:
+
+https://monzo.com/blog/2021/08/10/spinning-up-an-analytics-engineering-team
+
 Engineering progression:
 
 https://monzo.com/blog/2018/06/25/monzos-transparent-engineering-progression-framework
