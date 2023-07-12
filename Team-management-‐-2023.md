@@ -2,7 +2,9 @@ Topology-
 
 https://monzo.com/blog/2018/06/27/engineering-management-at-monzo
 
+1-1
 
+https://www.linkedin.com/pulse/how-conduct-one-on-one-meetings-engineering-manager-hasitha-liyanage/
 
 Engineering progression:
 
