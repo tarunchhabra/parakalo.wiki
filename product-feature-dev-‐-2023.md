@@ -19,3 +19,7 @@ https://monzo.com/blog/2021/08/10/spinning-up-an-analytics-engineering-team
 Machine Learning Team:
 
 https://medium.com/data-monzo/machine-learning-at-monzo-d83a7d1a71e1
+
+https://monzo.com/blog/2022/04/26/monzos-machine-learning-stack
+
+https://monzo.com/blog/2022/05/13/moving-from-data-science-into-machine-learning
