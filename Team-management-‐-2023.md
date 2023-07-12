@@ -28,6 +28,10 @@ Promote Mental health improvement - https://monzo.com/blog/2019/01/30/mental-hea
 Diversity and Inclusion - 
 https://monzo.com/blog/2019/03/21/diversity-and-inclusion
 
+Remote working:
+
+https://www.theengineeringmanager.com/growth/switching-to-a-remote-manager/
+
 Engineering management
 
 https://monzo.com/blog/engineering-management-at-monzo-technical-leadership-people-support
