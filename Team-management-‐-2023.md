@@ -5,6 +5,9 @@ https://monzo.com/blog/2018/06/27/engineering-management-at-monzo
 1-1
 
 https://www.linkedin.com/pulse/how-conduct-one-on-one-meetings-engineering-manager-hasitha-liyanage/
+https://www.theengineeringmanager.com/management-101/121s/
+https://www.theengineeringmanager.com/management-101/giving-feedback/
+https://www.theengineeringmanager.com/management-101/performance-reviews/
 
 Creating new data analytics team:
 
@@ -24,3 +27,7 @@ Promote Mental health improvement - https://monzo.com/blog/2019/01/30/mental-hea
 
 Diversity and Inclusion - 
 https://monzo.com/blog/2019/03/21/diversity-and-inclusion
+
+Engineering management
+
+https://monzo.com/blog/engineering-management-at-monzo-technical-leadership-people-support
