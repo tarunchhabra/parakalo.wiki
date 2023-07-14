@@ -64,8 +64,17 @@ How to motivate employees:
 
 https://timeular.com/blog/ways-motivate-employees/
 
+https://phauer.com/2019/motivate-team-software-developers/
 
+Doesn't look useful - https://davidburkus.com/2023/01/how-to-motivate-the-unmotivated/
 
 Avoiding micromanagement
 
 https://www.linkedin.com/business/learning/blog/productivity-tips/people-hate-micromanagers-here-are-3-tips-to-not-being-one?trk=lilblog_09-16-19_manage-high-performers_learning
+
+
+Remote working
+
+https://phauer.com/2021/leveling-up-management-skill-tree/#remote-leadership
+
+https://phauer.com/2022/book-remote-work-lessons-learned/
