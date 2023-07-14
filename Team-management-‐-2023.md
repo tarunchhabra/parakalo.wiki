@@ -1,3 +1,5 @@
+https://phauer.com/2021/leveling-up-management-skill-tree/
+
 https://medium.com/@nitindharny/leading-vs-managing-in-the-engineering-world-78f571e79583
 
 Topology-
