@@ -35,3 +35,37 @@ https://www.theengineeringmanager.com/growth/switching-to-a-remote-manager/
 Engineering management
 
 https://monzo.com/blog/engineering-management-at-monzo-technical-leadership-people-support
+
+Managing High performers:
+
+
+https://www.linkedin.com/business/learning/blog/productivity-tips/how-to-manage-your-absolute-best-employees
+
+https://timeular.com/blog/how-manage-high-performer/
+
+https://hbr.org/2017/06/how-to-manage-your-star-employee
+
+https://davidburkus.com/2022/03/how-to-manage-high-performers/
+
+https://www.insperity.com/blog/high-performing-employees
+
+
+Managing Low performers:
+
+
+https://www.linkedin.com/pulse/6-ways-improve-your-lowest-performers-based-how-google-james-osborne/
+
+https://davidburkus.com/2021/08/how-to-handle-low-performers/
+
+https://medium.com/swlh/managing-low-performers-3c455d2c4110
+
+
+How to motivate employees:
+
+https://timeular.com/blog/ways-motivate-employees/
+
+
+
+Avoiding micromanagement
+
+https://www.linkedin.com/business/learning/blog/productivity-tips/people-hate-micromanagers-here-are-3-tips-to-not-being-one?trk=lilblog_09-16-19_manage-high-performers_learning
