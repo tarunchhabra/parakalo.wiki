@@ -1,3 +1,5 @@
+https://medium.com/@nitindharny/leading-vs-managing-in-the-engineering-world-78f571e79583
+
 Topology-
 
 https://monzo.com/blog/2018/06/27/engineering-management-at-monzo
