@@ -82,3 +82,19 @@ Remote working
 https://phauer.com/2021/leveling-up-management-skill-tree/#remote-leadership
 
 https://phauer.com/2022/book-remote-work-lessons-learned/
+
+
+Performance reviews:
+
+https://phauer.com/2022/performance-reviews-skill-matrix-developers/
+
+
+
+Metrics for Engineering Manager
+
+https://devinterrupted.substack.com/p/dora-metrics-weve-been-using-them-00c
+
+
+Happiness at work
+
+https://davidburkus.com/2023/05/what-makes-employees-happy-at-work/
