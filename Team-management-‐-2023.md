@@ -72,6 +72,10 @@ https://phauer.com/2019/motivate-team-software-developers/
 
 Doesn't look useful - https://davidburkus.com/2023/01/how-to-motivate-the-unmotivated/
 
+https://davidburkus.com/2022/12/how-to-motivate-your-employees-as-a-leader/
+
+https://davidburkus.com/2023/01/how-to-motivate-the-unmotivated/
+
 Avoiding micromanagement
 
 https://www.linkedin.com/business/learning/blog/productivity-tips/people-hate-micromanagers-here-are-3-tips-to-not-being-one?trk=lilblog_09-16-19_manage-high-performers_learning
@@ -98,3 +102,6 @@ https://devinterrupted.substack.com/p/dora-metrics-weve-been-using-them-00c
 Happiness at work
 
 https://davidburkus.com/2023/05/what-makes-employees-happy-at-work/
+
+Building Resilient teams:
+https://davidburkus.com/2022/12/how-to-build-resilient-teams/
