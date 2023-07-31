@@ -13,8 +13,13 @@ https://monzo.com/blog/2018/06/27/engineering-management-at-monzo
 1-1
 
 https://www.linkedin.com/pulse/how-conduct-one-on-one-meetings-engineering-manager-hasitha-liyanage/
+
 https://www.theengineeringmanager.com/management-101/121s/
+
 https://www.theengineeringmanager.com/management-101/giving-feedback/
+
+https://www.theengineeringmanager.com/growth/keeping-your-1-to-1s-fresh/
+
 https://www.theengineeringmanager.com/management-101/performance-reviews/
 
 Creating new data analytics team:
