@@ -278,4 +278,7 @@ Micro frontEnds
 
 SSR - server side rendering 
 
+https://www.frontendinterviewhandbook.com/front-end-system-design
+https://www.frontendinterviewhandbook.com/front-end-system-design/ui-components/
+
 
