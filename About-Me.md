@@ -11,3 +11,7 @@ Dev Principles: SOLID, API-first, Multi Threading & Concurrency, Reactive Progra
 DevOps: Docker , Kubernetes (AWS EKS & RedHat OpenShift), Helm, Maven, Jenkins, GitHub, BitBucket
 
 His major experience and interest is in Java, Functional programming, Java EE (Jakarta EE), Spring, Microservices and Distributed System Design.
+
+
+Improvement areas: How to inspire others, getting people onside, shaping narratives, pushing situations into the shape that work for him
+https://www.ft.com/content/05b80ba4-fcc3-4f39-a0c3-97b025418b3c
