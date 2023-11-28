@@ -88,6 +88,9 @@ Active-Active and Active-Passive  -  https://www.youtube.com/watch?v=d-Bfi5qywFo
 
 ### Reverse Proxy
 
+https://www.youtube.com/watch?v=AuINJdBPf8I
+
+https://www.youtube.com/watch?v=4NB0NDtOwIQ
 
 ### Consistent Hashing
 
