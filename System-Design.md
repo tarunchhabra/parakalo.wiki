@@ -175,6 +175,8 @@ https://www.linkedin.com/pulse/database-reliability-write-ahead-logging-arpit-bh
 
 ### Caching
 
+https://www.youtube.com/watch?v=dGAgxozNWFE
+
 basic - https://hazelcast.com/glossary/memory-caching/
 
 https://aws.amazon.com/caching/
