@@ -7,3 +7,5 @@ https://blog.codeminer42.com/scalable-frontend-1-architecture-9b80a16b8ec7/
 
 
 https://nextjs.org/learn-pages-router/seo/web-performance
+
+https://www.telerik.com/blogs/getting-started-accessibility-react
