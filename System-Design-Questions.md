@@ -32,7 +32,9 @@ https://www.youtube.com/watch?v=2WyfCTSEpyo
 
 https://www.youtube.com/watch?v=-bo7oVejgRM
 
-Doubt - so Fb app will get the url of s3 for image or the CDN url ? CDN url
+https://aws.amazon.com/cloudfront/dynamic-content/
+
+Doubt - so Fb app will get the url of s3 for image or the CDN url ? CDN will pass the S3 url to client
 
 
 
