@@ -263,9 +263,13 @@ https://www.baeldung.com/spring-retry
 
 https://spring.io/blog/2021/04/05/api-rate-limiting-with-spring-cloud-gateway
 
+https://reflectoring.io/retry-with-resilience4j/
+
+https://reflectoring.io/rate-limiting-with-springboot-resilience4j/
+
 ### Exponential Backoff
 
-### BackPressure
+### BackPressure https://www.baeldung.com/spring-webflux-backpressure
 
 
 
