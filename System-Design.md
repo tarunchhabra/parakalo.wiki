@@ -273,6 +273,11 @@ https://reflectoring.io/rate-limiting-with-springboot-resilience4j/
 
 
 
+Operational Aspects
+
+Reliability - https://www.atlassian.com/incident-management/kpis/reliability-vs-availability
+
+
 ### DDD - Domain Driven Design
 
 https://www.youtube.com/watch?v=ZZp9RQEGeqQ
