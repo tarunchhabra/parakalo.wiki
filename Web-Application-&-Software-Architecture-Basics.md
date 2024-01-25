@@ -69,3 +69,13 @@ All the social applications like Instagram, Facebook, large scale industry servi
 
 Why The Need For So Many Tiers? #
 Two software design principles that are key to explaining this are the Single Responsibility Principle & the Separation of Concerns.
+
+
+
+Architecture Tradeoffs   https://www.developertoarchitect.com/lessons/lesson17.html
+Analyzing Tradeoffs - https://www.developertoarchitect.com/lessons/lesson145.html
+Classifying Architecture Patterns  - https://www.developertoarchitect.com/lessons/lesson6.html
+
+Components - https://www.developertoarchitect.com/lessons/lesson8.html
+Analyzing Architecture: Macro Techniques & Coupling https://www.developertoarchitect.com/lessons/lesson9.html
+Analyzing MS Architecture anti patterns : https://www.developertoarchitect.com/lessons/lesson10.html
