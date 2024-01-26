@@ -77,5 +77,7 @@ Analyzing Tradeoffs - https://www.developertoarchitect.com/lessons/lesson145.htm
 Classifying Architecture Patterns  - https://www.developertoarchitect.com/lessons/lesson6.html
 
 Components - https://www.developertoarchitect.com/lessons/lesson8.html
-Analyzing Architecture: Macro Techniques & Coupling https://www.developertoarchitect.com/lessons/lesson9.html
+
+Analysing Architecture: Macro Techniques & Coupling https://www.developertoarchitect.com/lessons/lesson9.html
+
 Analyzing MS Architecture anti patterns : https://www.developertoarchitect.com/lessons/lesson10.html
