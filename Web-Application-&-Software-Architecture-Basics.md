@@ -73,7 +73,9 @@ Two software design principles that are key to explaining this are the Single Re
 
 
 Architecture Tradeoffs   https://www.developertoarchitect.com/lessons/lesson17.html
-Analyzing Tradeoffs - https://www.developertoarchitect.com/lessons/lesson145.html
+
+Analysing Tradeoffs - https://www.developertoarchitect.com/lessons/lesson145.html
+
 Classifying Architecture Patterns  - https://www.developertoarchitect.com/lessons/lesson6.html
 
 Components - https://www.developertoarchitect.com/lessons/lesson8.html
