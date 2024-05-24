@@ -1,5 +1,7 @@
 List of real world examples - https://github.com/systemdesign42/system-design
 
+Approach - https://www.youtube.com/watch?v=i7twT3x5yv8
+
 Mental Map or Template for System Design question
 
 Use DNS route 53
