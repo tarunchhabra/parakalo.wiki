@@ -301,3 +301,7 @@ https://www.frontendinterviewhandbook.com/front-end-system-design/ui-components/
 https://stackify.com/application-performance-metrics/
 
 Full stack observability - https://www.youtube.com/watch?v=Ga5AvnVDnkw
+
+Latency metrics - https://www.youtube.com/watch?v=lJ4NEMNBeS4
+https://www.youtube.com/watch?v=BrzhaXSEWy8&t=205s
+https://www.youtube.com/watch?v=3JdQOExKtUY
