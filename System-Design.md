@@ -296,3 +296,8 @@ https://www.frontendinterviewhandbook.com/front-end-system-design
 https://www.frontendinterviewhandbook.com/front-end-system-design/ui-components/
 
 
+# Observability & APM - https://aws.amazon.com/what-is/application-performance-monitoring/
+
+https://stackify.com/application-performance-metrics/
+
+Full stack observability - https://www.youtube.com/watch?v=Ga5AvnVDnkw
