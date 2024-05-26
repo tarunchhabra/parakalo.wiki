@@ -9,3 +9,5 @@ Monitoring - Datadog,GrafanA
 Incident Management - PagerDuty, OpsGenie
 
 Data pipelines- https://www.youtube.com/watch?v=Hv1XiSsouU8
+
+Databases vs DWH vs Datalakes - https://www.youtube.com/watch?v=-bSkREem8dM
