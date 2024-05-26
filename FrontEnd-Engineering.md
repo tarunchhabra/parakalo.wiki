@@ -1,3 +1,9 @@
+
+
+https://www.youtube.com/watch?v=O-Nm9j4pLE4
+
+
+
 https://hackr.io/blog/typescript-vs-javascript
 
 
