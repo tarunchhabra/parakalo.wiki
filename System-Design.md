@@ -1,6 +1,10 @@
 ## System Design
 
+RoadMap - https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu
+https://www.youtube.com/watch?v=CC2euo2Ez3Y
 
+Basic concepts - https://www.youtube.com/watch?v=i53Gi_K3o7I
+https://www.youtube.com/watch?v=l3X1t3kpmwY
 
 https://blog.tryexponent.com/what-is-system-design-in-technical-program-management/
 
