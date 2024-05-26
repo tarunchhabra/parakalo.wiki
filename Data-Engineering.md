@@ -8,4 +8,4 @@ Data Storage e- NoSQL DB, DWH, S3 data lake,
 Monitoring - Datadog,GrafanA
 Incident Management - PagerDuty, OpsGenie
 
-Data pipelines-
+Data pipelines- https://www.youtube.com/watch?v=Hv1XiSsouU8
