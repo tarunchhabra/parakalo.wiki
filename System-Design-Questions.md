@@ -137,6 +137,9 @@ https://www.youtube.com/watch?v=lYoSd2WCJTo&t=907s
 
 **Video Processing** -  https://www.youtube.com/watch?v=x9Hrn0oNmJM
 
+https://www.youtube.com/watch?v=PuU_0esYyhg
+
+https://www.youtube.com/watch?v=jPKTo1iGQiE
 
 https://www.codekarle.com/images/Netflix.png
 
@@ -147,6 +150,8 @@ https://www.youtube.com/watch?v=psQzyFfsUGU
 https://www.youtube.com/watch?v=hvEDt_XGIWk
 
 https://www.youtube.com/watch?v=HV9ffEMwLM4&t=9s
+
+
 
 ### Dynamic ad insertion (DAI or SSAI) works in Youtube, Facebook, Netflix
 
