@@ -1,0 +1,1 @@
+https://www.industrialempathy.com/posts/11-years-at-google/
