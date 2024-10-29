@@ -3,7 +3,7 @@ Role of EM
 
 https://www.jrothman.com/articles/1999/01/successful-engineering-management-7-lessons-learned/
 
-
+https://www.jrothman.com/articles/2003/12/successful-software-management-14-lessons-learned/
 
 https://www.toptal.com/engineering-management/a-day-in-life-engineering-manager
 
