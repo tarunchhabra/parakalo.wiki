@@ -1,4 +1,9 @@
 
+Role of EM
+
+https://www.jrothman.com/articles/1999/01/successful-engineering-management-7-lessons-learned/
+
+
 
 https://www.toptal.com/engineering-management/a-day-in-life-engineering-manager
 
