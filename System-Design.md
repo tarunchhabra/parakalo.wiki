@@ -203,6 +203,12 @@ https://reflectoring.io/spring-boot-hazelcast/
 
 Cache Access eviction strategies - Read Hazelcast PDF - LRU, LFU
 
+https://www.youtube.com/watch?v=U3RkDLtS7uY
+
+https://www.youtube.com/watch?v=wh98s0XhMmQ
+
+Cache writes: https://www.youtube.com/watch?v=ULgXBImWVWQ
+
 
 ### Security - SAML, OpenId, OAuth2.0
 
