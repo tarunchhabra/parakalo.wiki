@@ -56,6 +56,7 @@ https://www.baeldung.com/cs/distributed-systems-guide
 https://www.freecodecamp.org/news/systems-design-for-interviews/
 
 
+
 ## CAP theorem
 
 https://blog.tryexponent.com/cap-theorem/
@@ -98,6 +99,11 @@ Active-Active and Active-Passive  -  https://www.youtube.com/watch?v=d-Bfi5qywFo
 https://www.youtube.com/watch?v=AuINJdBPf8I
 
 https://www.youtube.com/watch?v=4NB0NDtOwIQ
+
+
+## Scalability
+
+https://www.youtube.com/watch?v=EWS_CIxttVw
 
 ### Consistent Hashing
 
