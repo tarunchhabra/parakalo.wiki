@@ -170,7 +170,9 @@ Sharding in Oracle - https://www.youtube.com/watch?v=9sXYEM5s15A
 
 https://aws.amazon.com/blogs/database/sharding-with-amazon-relational-database-service/
 
+## Database scaling strategies 
 
+https://www.youtube.com/watch?v=_1IKwnbscQU
 
 ## Database Performance
 
